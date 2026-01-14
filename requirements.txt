@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-openai
+langchain-community
+pandas
+sqlalchemy
+streamlit
+matplotlib
+seaborn
+numpy
+pymongo
