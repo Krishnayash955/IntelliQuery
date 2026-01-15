@@ -1,0 +1,27 @@
+# IntelliQuery Backend Requirements
+
+# Django
+django>=4.2
+djangorestframework>=3.14
+django-cors-headers>=4.3
+
+# LangChain
+langchain>=0.1
+langchain-core>=0.1
+langchain-openai>=0.0.5
+langchain-community>=0.0.10
+
+# Data processing
+pandas>=2.0
+numpy>=1.24
+
+# Database
+sqlalchemy>=2.0
+pymongo>=4.6
+psycopg2-binary>=2.9
+
+# Plotting (for CSV analysis)
+matplotlib>=3.8
+
+# Utils
+python-dotenv>=1.0

@@ -1,114 +1,152 @@
-# Querypls LangChain – SQL + CSV Assistant
+# IntelliQuery
 
-An intelligent query processing system powered by **LangChain** and **LLM7.io** that automatically routes user requests to either SQL generation/analysis or CSV data analysis. Backed by a modern web UI built with **Streamlit**.
+A powerful SQL + MongoDB + CSV analysis assistant powered by LangChain and LLM.
+
+## Architecture
+
+This project uses:
+- **Backend**: Django REST Framework API
+- **Frontend**: React with TypeScript + Vite + Material-UI
 
 ## Features
 
-✨ **Dual-Mode Processing**
-- **SQL Mode**: Generate, execute, and analyze SQL queries on your database
-- **CSV Mode**: Analyze uploaded CSV files with pandas and generate visualizations with matplotlib
+✨ **Multi-Mode Processing**
+- **SQL Mode**: Generate, analyze, and optimize SQL queries
+- **MongoDB Mode**: Generate and analyze MongoDB queries  
+- **CSV Mode**: Analyze uploaded CSV files with pandas and generate visualizations
 
 🤖 **Intelligent Routing**
-- Automatically classifies user requests as SQL or CSV based on keywords
+- Automatically classifies user requests as SQL, MongoDB, or CSV based on keywords
 - Seamless switching between modes
 
-📊 **Smart CSV Analysis**
+📊 **Smart Analysis**
 - Execute Python code for data analysis and visualization
-- Support for multiple plots (fig1, fig2, fig3, etc.)
-- Returns both analysis results and generated code
+- Support for multiple plots
+- Virtual tables/collections for non-existent schemas
 
 💬 **Natural Language Processing**
-- Convert natural language queries to SQL
-- Analyze database schemas automatically
-- Display table information and samples
+- Convert natural language to SQL or MongoDB queries
+- Analyze and optimize existing queries
+- Display schema information and samples
 
-🎨 **User-Friendly Interface**
-- Clean Streamlit web UI
+🎨 **Modern User Interface**
+- React + Material-UI frontend
 - File upload for CSV processing
-- Code display for transparency and debugging
+- Syntax-highlighted code display
 - Real-time results and visualizations
 
 ## Project Structure
 
 ```
-querypls-langchain/
-├── main.py                 # Core processing logic (router + agents)
-├── config.py              # LLM configuration and API setup
-├── router.py              # Request routing logic
-├── requirements.txt       # Project dependencies
-├── agents/
-│   ├── csv_agent.py      # CSV analysis with pandas/matplotlib
-│   └── sql_engine.py     # SQL generation and database interaction
-├── frontend/
-│   └── app.py            # Streamlit web interface
-└── utils/
-    └── db.py             # Database initialization and utilities
+IntelliQuery/
+├── backend/                    # Django Backend
+│   ├── manage.py
+│   ├── requirements.txt
+│   ├── intelliquery/           # Django project settings
+│   │   ├── settings.py
+│   │   ├── urls.py
+│   │   └── wsgi.py
+│   └── api/                    # REST API app
+│       ├── views.py            # API endpoints
+│       ├── urls.py
+│       ├── services/           # Business logic
+│       │   ├── config.py       # LLM configuration
+│       │   ├── router.py       # Query routing
+│       │   ├── sql_engine.py   # SQL generation/analysis
+│       │   ├── csv_agent.py    # CSV analysis
+│       │   └── mongo_agent.py  # MongoDB queries
+│       └── utils/
+│           └── db.py           # Database utilities
+│
+├── frontend-react/             # React Frontend
+│   ├── package.json
+│   ├── vite.config.ts
+│   ├── src/
+│   │   ├── main.tsx
+│   │   ├── App.tsx
+│   │   ├── components/
+│   │   │   ├── FileUpload.tsx
+│   │   │   └── ResultDisplay.tsx
+│   │   └── services/
+│   │       └── api.ts
+│   └── index.html
+│
+├── frontend/                   # (Legacy) Streamlit frontend
+├── agents/                     # (Legacy) Agent modules
+└── utils/                      # (Legacy) Utilities
 ```
 
 ## Installation
 
 ### Prerequisites
-- Python 3.8 or higher
-- API key from llm7.io (OpenAI-compatible)
+- Python 3.10+
+- Node.js 18+
+- MongoDB (optional, for MongoDB features)
 
-### Setup
+### Backend Setup
 
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd querypls-langchain
-   ```
-
-2. **Install dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Configure API credentials**
-   
-   Set environment variables for your llm7.io API credentials:
-   
-   **On Windows (PowerShell):**
-   ```powershell
-   $env:OPENAI_API_KEY = "your-api-key-here"
-   $env:OPENAI_API_BASE = "https://api.llm7.io/v1"
-   ```
-   
-   **On macOS/Linux (Bash):**
-   ```bash
-   export OPENAI_API_KEY="your-api-key-here"
-   export OPENAI_API_BASE="https://api.llm7.io/v1"
-   ```
-   
-   Or add to your system's permanent environment variables.
-
-## Usage
-
-### Running the Application
-
-Start the Streamlit web interface:
 ```bash
-streamlit run frontend/app.py
+cd backend
+
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run migrations
+python manage.py migrate
+
+# Start the development server
+python manage.py runserver
 ```
 
-The app will open at `http://localhost:8501`
+The backend API will be available at `http://localhost:8000/api/`
 
-### Using the Interface
+### Frontend Setup
 
-1. **Upload CSV (Optional)**
-   - Click "Upload a CSV file" to process CSV data
-   - Preview the data in the expandable section
+```bash
+cd frontend-react
 
-2. **Ask Your Question**
-   - Enter a natural language query, SQL, or CSV analysis request
-   - Examples:
-     - SQL: "Write a SQL query that selects all customers who made a purchase in the last month"
-     - CSV: "Create a scatter plot of price vs quantity"
-     - CSV: "Show me the distribution of values"
+# Install dependencies
+npm install
 
-3. **View Results**
-   - SQL Mode: See detected tables, schemas, and generated SQL
-   - CSV Mode: View analysis results and generated visualizations
+# Start the development server
+npm run dev
+```
+
+The frontend will be available at `http://localhost:3000`
+
+## API Endpoints
+
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/api/health/` | GET | Health check |
+| `/api/upload-csv/` | POST | Upload a CSV file |
+| `/api/query/` | POST | Process a query (SQL/MongoDB/CSV) |
+
+### Query Request Body
+
+```json
+{
+  "query": "Your natural language query or SQL/MongoDB statement",
+  "csv_data": [{"col1": "val1", ...}]
+}
+```
+
+## Environment Variables
+
+Create a `.env` file in the backend directory:
+
+```env
+DEBUG=True
+DJANGO_SECRET_KEY=your-secret-key
+MONGO_URI=mongodb://localhost:27017/
+MONGO_DB_NAME=intelliquery
+OPENAI_API_KEY=your-api-key
+OPENAI_API_BASE=https://api.llm7.io/v1
+```
 
 ## How It Works
 
@@ -116,9 +154,9 @@ The app will open at `http://localhost:8501`
 
 The `Router` classifies requests based on keywords:
 
-**CSV Mode Keywords**: `csv`, `dataframe`, `plot`, `chart`, `graph`, `visualize`, `histogram`, `scatter`, etc.
-
-**SQL Mode Keywords**: Everything else (SQL queries, analysis requests)
+- **CSV Mode**: `csv`, `dataframe`, `plot`, `chart`, `graph`, `visualize`, `histogram`, `scatter`, etc.
+- **MongoDB Mode**: `mongo`, `mongodb`, `document`, `collection`, `aggregate`, `$match`, `$group`, etc.
+- **SQL Mode**: Everything else (SQL queries, analysis requests)
 
 ### SQL Processing
 
@@ -127,6 +165,13 @@ The `Router` classifies requests based on keywords:
 3. Use LLM to generate SQL based on the request
 4. Return generated SQL and table information
 
+### MongoDB Processing
+
+1. Extract collection names from the query
+2. Infer schema from existing collections or create virtual collections
+3. Use LLM to generate or analyze MongoDB queries
+4. Return generated query and analysis
+
 ### CSV Processing
 
 1. Receive user request and pandas DataFrame
@@ -134,97 +179,43 @@ The `Router` classifies requests based on keywords:
 3. Execute the generated code with matplotlib for plots
 4. Return analysis results and generated code
 
-## Configuration
+## Running with Docker (Optional)
 
-### Supported Models
+### MongoDB
 
-Default: `deepseek-chat`
-
-Modify in `config.py`:
-```python
-llm = get_llm(model="model-name", temperature=0.1)
+```bash
+docker run -d -p 27017:27017 --name mongo mongo:latest
 ```
-
-### Temperature Setting
-
-- `0.1` (default): More deterministic, consistent results
-- `0.5`: Balanced creativity and consistency
-- `1.0`: More creative and varied responses
-
-## Dependencies
-
-- **langchain** / **langchain-core** / **langchain-openai** - LLM orchestration
-- **pandas** - Data manipulation and analysis
-- **sqlalchemy** - Database interaction
-- **streamlit** - Web UI framework
-- **matplotlib** - Visualization
-- **seaborn** - Statistical visualization
-- **numpy** - Numerical computing
 
 ## Development
 
-### Adding a New Agent
+### Building for Production
 
-1. Create a new file in `agents/` directory
-2. Implement your agent logic with LangChain components
-3. Import and integrate in `main.py`'s `process()` function
-
-### Customizing the Router
-
-Modify `router.py` to add new keywords or classification logic:
-```python
-if any(keyword in msg for keyword in your_keywords):
-    return "YOUR_MODE"
+**Backend:**
+```bash
+cd backend
+python manage.py collectstatic
+gunicorn intelliquery.wsgi:application
 ```
 
-## Troubleshooting
+**Frontend:**
+```bash
+cd frontend-react
+npm run build
+```
 
-### "API Key not found"
-- Ensure `OPENAI_API_KEY` is set in `config.py` or environment variables
-- Verify your llm7.io credentials are correct
+## Legacy Streamlit Frontend
 
-### CSV upload fails
-- Check that the CSV file is properly formatted
-- Ensure pandas can read the file (UTF-8 encoding recommended)
+The original Streamlit frontend is still available in the `frontend/` directory:
 
-### Generated SQL not executing
-- Check database connection in `agents/sql_engine.py`
-- Verify table names in your database schema
-
-### Plots not displaying
-- Ensure matplotlib is installed correctly
-- Generated code must store plots in `fig1`, `fig2`, etc. variables
-
-## Security Notes
-
-⚠️ **WARNING**: API keys are visible in `config.py`. For production use:
-
-1. Use environment variables instead
-2. Never commit API keys to version control
-3. Use `.gitignore` to exclude sensitive files
-4. Consider using a secrets management tool
-
-## Future Enhancements
-
-- [ ] Multi-turn conversation history
-- [ ] Support for more database types
-- [ ] Advanced visualization options
-- [ ] Query caching and optimization
-- [ ] User authentication and session management
-- [ ] Support for additional LLM providers
+```bash
+streamlit run frontend/app.py
+```
 
 ## License
 
-Specify your license here (e.g., MIT, Apache 2.0, etc.)
-
-## Contributors
-
-- **Author**: Your Name / MSRIT 4th Year Project
-
-## Support
-
-For issues, questions, or suggestions, please open an issue or contact the project maintainers.
+MIT
 
 ---
 
-**Built with ❤️ using LangChain + Streamlit + LLM7.io**
+**Built with ❤️ using Django + React + LangChain**
