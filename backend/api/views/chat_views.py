@@ -68,7 +68,7 @@ class ChatSessionDetailView(generics.RetrieveUpdateDestroyAPIView):
     """Get, update, or delete a chat session."""
     permission_classes = [IsAuthenticated]
     serializer_class = ChatSessionSerializer
-    lookup_field = 'id'
+    lookup_field = 'pk'
     
     def get_queryset(self):
         return ChatSession.objects.filter(user=self.request.user)
@@ -108,7 +108,7 @@ class ChatMessageListView(generics.ListAPIView):
     serializer_class = ChatMessageSerializer
     
     def get_queryset(self):
-        session_id = self.kwargs.get('session_id')
+        session_id = self.kwargs.get('pk')
         return ChatMessage.objects.filter(
             session_id=session_id,
             session__user=self.request.user
@@ -119,13 +119,13 @@ class ClearChatView(APIView):
     """Clear all messages in a chat session."""
     permission_classes = [IsAuthenticated]
     
-    def delete(self, request, session_id):
+    def delete(self, request, pk):
         try:
-            session = ChatSession.objects.get(id=session_id, user=request.user)
+            session = ChatSession.objects.get(id=pk, user=request.user)
             message_count = session.messages.count()
             session.messages.all().delete()
             logger.info(
-                f"Chat cleared: session_id={session_id}, "
+                f"Chat cleared: session_id={pk}, "
                 f"messages_deleted={message_count}"
             )
             return Response({

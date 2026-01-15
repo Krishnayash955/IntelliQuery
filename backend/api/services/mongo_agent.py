@@ -224,15 +224,17 @@ Format the response clearly with "OPTIMIZED QUERY:" followed by the code, then "
 # PUBLIC FUNCTIONS
 # ---------------------------------------------------------------------------
 
-def generate_mongo_from_nl(user_query: str) -> Dict[str, Any]:
+def generate_mongo_from_nl(user_query: str, mongo_db=None) -> Dict[str, Any]:
     """
     Natural-language → MongoDB query.
+    mongo_db: PyMongo database instance for user's MongoDB connection (optional)
     """
     try:
-        db = get_mongo_db()
+        if mongo_db is None:
+            mongo_db = get_mongo_db()
         collections_info = ""
-        for collection_name in db.list_collection_names():
-            collections_info += f"\n{describe_collection(collection_name)}\n"
+        for collection_name in mongo_db.list_collection_names():
+            collections_info += f"\n{describe_collection(collection_name, mongo_db=mongo_db)}\n"
     except Exception as e:
         collections_info = f"Could not connect to MongoDB: {e}\nUsing generic MongoDB knowledge."
 
@@ -247,8 +249,9 @@ def generate_mongo_from_nl(user_query: str) -> Dict[str, Any]:
     for coll in collections:
         if coll not in VIRTUAL_COLLECTIONS:
             try:
-                db = get_mongo_db()
-                if coll not in db.list_collection_names():
+                if mongo_db is None:
+                    mongo_db = get_mongo_db()
+                if coll not in mongo_db.list_collection_names():
                     build_virtual_collection(coll, query)
             except:
                 build_virtual_collection(coll, query)
@@ -264,15 +267,17 @@ def generate_mongo_from_nl(user_query: str) -> Dict[str, Any]:
     }
 
 
-def analyze_mongo_query(query: str) -> Dict[str, Any]:
+def analyze_mongo_query(query: str, mongo_db=None) -> Dict[str, Any]:
     """
     Raw MongoDB query → analysis and optimization.
+    mongo_db: PyMongo database instance for user's MongoDB connection (optional)
     """
     try:
-        db = get_mongo_db()
+        if mongo_db is None:
+            mongo_db = get_mongo_db()
         collections_info = ""
-        for collection_name in db.list_collection_names():
-            collections_info += f"\n{describe_collection(collection_name)}\n"
+        for collection_name in mongo_db.list_collection_names():
+            collections_info += f"\n{describe_collection(collection_name, mongo_db=mongo_db)}\n"
     except Exception as e:
         collections_info = f"Could not connect to MongoDB: {e}\nUsing generic MongoDB knowledge."
 
@@ -312,8 +317,9 @@ def analyze_mongo_query(query: str) -> Dict[str, Any]:
     for coll in collections:
         if coll not in VIRTUAL_COLLECTIONS:
             try:
-                db = get_mongo_db()
-                if coll not in db.list_collection_names():
+                if mongo_db is None:
+                    mongo_db = get_mongo_db()
+                if coll not in mongo_db.list_collection_names():
                     build_virtual_collection(coll, query)
             except:
                 build_virtual_collection(coll, query)
@@ -329,10 +335,11 @@ def analyze_mongo_query(query: str) -> Dict[str, Any]:
     }
 
 
-def handle_mongo_with_csv(user_text: str, documents: List[Dict[str, Any]]) -> Dict[str, Any]:
+def handle_mongo_with_csv(user_text: str, documents: List[Dict[str, Any]], mongo_db=None) -> Dict[str, Any]:
     """
     Handle MongoDB queries with CSV data context.
     Convert CSV documents to MongoDB collection context.
+    mongo_db: PyMongo database instance (optional, not used for CSV but kept for consistency)
     """
     # Create a virtual collection from the CSV data
     if documents:
@@ -376,13 +383,14 @@ def handle_mongo_with_csv(user_text: str, documents: List[Dict[str, Any]]) -> Di
     return result
 
 
-def handle_mongo(user_text: str) -> Dict[str, Any]:
+def handle_mongo(user_text: str, mongo_db=None) -> Dict[str, Any]:
     """
     Entry point for MongoDB queries.
     - If text looks like MongoDB query, analyze it.
     - Otherwise, treat as natural-language and generate MongoDB query.
+    - mongo_db: PyMongo database instance for user's MongoDB connection (optional)
     """
     if looks_like_mongo_query(user_text):
-        return analyze_mongo_query(user_text)
+        return analyze_mongo_query(user_text, mongo_db=mongo_db)
     else:
-        return generate_mongo_from_nl(user_text)
+        return generate_mongo_from_nl(user_text, mongo_db=mongo_db)

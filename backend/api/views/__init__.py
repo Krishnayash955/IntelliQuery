@@ -22,6 +22,7 @@ from .chat_views import (
     ChatSessionListCreateView,
     ChatSessionDetailView,
     ChatMessageListView,
+    ClearChatView,
 )
 
 from .query_views import (
@@ -29,6 +30,7 @@ from .query_views import (
     SQLQueryView,
     MongoQueryView,
     CSVUploadView,
+    CSVAnalysisView,
     QueryHistoryView,
 )
 
@@ -48,10 +50,12 @@ __all__ = [
     'ChatSessionListCreateView',
     'ChatSessionDetailView',
     'ChatMessageListView',
+    'ClearChatView',
     # Query
     'HealthCheckView',
     'SQLQueryView',
     'MongoQueryView',
     'CSVUploadView',
+    'CSVAnalysisView',
     'QueryHistoryView',
 ]

@@ -74,7 +74,8 @@ class RegisterView(generics.CreateAPIView):
             
             return Response({
                 'user': UserSerializer(user).data,
-                'tokens': tokens,
+                'access': tokens['access'],
+                'refresh': tokens['refresh'],
                 'message': 'Registration successful'
             }, status=status.HTTP_201_CREATED)
         
@@ -127,7 +128,8 @@ class LoginView(APIView):
             return Response({
                 'user': UserSerializer(user).data,
                 'profile': UserProfileSerializer(profile).data,
-                'tokens': tokens,
+                'access': tokens['access'],
+                'refresh': tokens['refresh'],
                 'message': 'Login successful'
             })
         else:

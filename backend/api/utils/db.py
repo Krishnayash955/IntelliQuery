@@ -148,12 +148,14 @@ def init_mongo_demo():
         print("MongoDB functionality will be limited until MongoDB is running.")
 
 
-def describe_table(table_name: str) -> str:
+def describe_table(table_name: str, engine=None) -> str:
     """
     Return a textual schema for the given table using PostgreSQL information_schema.
     If table doesn't exist, returns an [ERROR] message string.
+    engine: SQLAlchemy engine (uses default if not provided)
     """
-    engine = get_engine()
+    if engine is None:
+        engine = get_engine()
     try:
         query = """
             SELECT column_name, data_type, is_nullable, column_default
@@ -169,14 +171,16 @@ def describe_table(table_name: str) -> str:
         return f"[ERROR] Could not inspect table '{table_name}': {e}"
 
 
-def describe_collection(collection_name: str) -> str:
+def describe_collection(collection_name: str, mongo_db=None) -> str:
     """
     Return a textual description of the MongoDB collection.
     Shows sample documents and inferred schema.
+    mongo_db: PyMongo database instance (uses default if not provided)
     """
     try:
-        db = get_mongo_db()
-        collection = db[collection_name]
+        if mongo_db is None:
+            mongo_db = get_mongo_db()
+        collection = mongo_db[collection_name]
         sample_docs = list(collection.find().limit(3))
         if not sample_docs:
             return f"[INFO] Collection '{collection_name}' exists but is empty."

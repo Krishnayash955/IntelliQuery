@@ -1,0 +1,1206 @@
+INFO 2026-01-15 19:37:44,945 autoreload 62018 127616797704320 Watching for file changes with StatReloader
+INFO 2026-01-15 19:45:13,363 autoreload 62018 127616797704320 /home/vishnu-kumar-k/IntelliQuery/backend/intelliquery/settings.py changed, reloading.
+INFO 2026-01-15 19:45:13,853 autoreload 66127 129933308129408 Watching for file changes with StatReloader
+INFO 2026-01-15 19:45:41,379 autoreload 66559 137522552557696 Watching for file changes with StatReloader
+INFO 2026-01-15 19:49:17,205 log 66559 137521526736576 "OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+WARNING 2026-01-15 19:49:17,252 auth_views 66559 137521526736576 Registration failed: {'password2': [ErrorDetail(string='This field is required.', code='required')], 'first_name': [ErrorDetail(string='This field may not be blank.', code='blank')], 'last_name': [ErrorDetail(string='This field may not be blank.', code='blank')]}
+WARNING 2026-01-15 19:49:17,252 log 66559 137521526736576 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:49:17,253 log 66559 137521526736576 "POST /api/auth/register/ HTTP/1.1" 400 132
+WARNING 2026-01-15 19:49:27,548 auth_views 66559 137521526736576 Registration failed: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+WARNING 2026-01-15 19:49:27,548 log 66559 137521526736576 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:49:27,548 log 66559 137521526736576 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2026-01-15 19:49:40,777 auth_views 66559 137521526736576 Registration failed: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+WARNING 2026-01-15 19:49:40,777 log 66559 137521526736576 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:49:40,778 log 66559 137521526736576 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2026-01-15 19:49:42,632 auth_views 66559 137521526736576 Registration failed: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+WARNING 2026-01-15 19:49:42,632 log 66559 137521526736576 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:49:42,632 log 66559 137521526736576 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2026-01-15 19:49:43,338 auth_views 66559 137521526736576 Registration failed: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+WARNING 2026-01-15 19:49:43,338 log 66559 137521526736576 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:49:43,338 log 66559 137521526736576 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2026-01-15 19:49:43,530 auth_views 66559 137521526736576 Registration failed: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+WARNING 2026-01-15 19:49:43,530 log 66559 137521526736576 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:49:43,531 log 66559 137521526736576 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2026-01-15 19:49:44,188 auth_views 66559 137521526736576 Registration failed: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+WARNING 2026-01-15 19:49:44,189 log 66559 137521526736576 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:49:44,189 log 66559 137521526736576 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2026-01-15 19:49:44,390 auth_views 66559 137521526736576 Registration failed: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+WARNING 2026-01-15 19:49:44,390 log 66559 137521526736576 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:49:44,391 log 66559 137521526736576 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2026-01-15 19:49:50,855 auth_views 66559 137521526736576 Registration failed: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+WARNING 2026-01-15 19:49:50,855 log 66559 137521526736576 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:49:50,856 log 66559 137521526736576 "POST /api/auth/register/ HTTP/1.1" 400 41
+WARNING 2026-01-15 19:49:51,070 auth_views 66559 137521526736576 Registration failed: {'password2': [ErrorDetail(string='This field is required.', code='required')]}
+WARNING 2026-01-15 19:49:51,071 log 66559 137521526736576 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:49:51,071 log 66559 137521526736576 "POST /api/auth/register/ HTTP/1.1" 400 41
+INFO 2026-01-15 19:50:49,762 autoreload 66559 137522552557696 /home/vishnu-kumar-k/IntelliQuery/backend/api/serializers.py changed, reloading.
+INFO 2026-01-15 19:50:50,594 autoreload 70457 124252396941440 Watching for file changes with StatReloader
+INFO 2026-01-15 19:51:03,006 autoreload 70457 124252396941440 /home/vishnu-kumar-k/IntelliQuery/backend/api/serializers.py changed, reloading.
+INFO 2026-01-15 19:51:03,763 autoreload 70666 137038061076608 Watching for file changes with StatReloader
+INFO 2026-01-15 19:51:09,937 autoreload 70666 137038061076608 /home/vishnu-kumar-k/IntelliQuery/backend/api/serializers.py changed, reloading.
+INFO 2026-01-15 19:51:10,679 autoreload 70798 132184968921216 Watching for file changes with StatReloader
+ERROR 2026-01-15 19:51:19,785 log 70798 132183943546560 Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: relation "api_userprofile" does not exist
+LINE 1: INSERT INTO "api_userprofile" ("user_id", "created_at", "upd...
+                    ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/generics.py", line 194, in post
+    return self.create(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/backend/api/views/auth_views.py", line 59, in create
+    user = serializer.save()
+           ^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/backend/api/serializers.py", line 61, in create
+    UserProfile.objects.create(user=user)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 874, in save
+    self.save_base(
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 966, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1167, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1218, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: relation "api_userprofile" does not exist
+LINE 1: INSERT INTO "api_userprofile" ("user_id", "created_at", "upd...
+                    ^
+
+ERROR 2026-01-15 19:51:19,788 log 70798 132183943546560 "POST /api/auth/register/ HTTP/1.1" 500 27811
+INFO 2026-01-15 19:52:48,787 autoreload 72206 137236154024064 Watching for file changes with StatReloader
+WARNING 2026-01-15 19:52:57,462 auth_views 72206 137235127076544 Registration failed: {'username': [ErrorDetail(string='A user with that username already exists.', code='unique')]}
+WARNING 2026-01-15 19:52:57,463 log 72206 137235127076544 Bad Request: /api/auth/register/
+WARNING 2026-01-15 19:52:57,464 log 72206 137235127076544 "POST /api/auth/register/ HTTP/1.1" 400 58
+INFO 2026-01-15 19:53:05,496 log 72206 137235127076544 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+ERROR 2026-01-15 19:53:05,857 log 72206 137235127076544 Internal Server Error: /api/auth/login/
+Traceback (most recent call last):
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: relation "api_loginhistory" does not exist
+LINE 1: INSERT INTO "api_loginhistory" ("id", "user_id", "login_time...
+                    ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/backend/api/views/auth_views.py", line 113, in post
+    LoginHistory.objects.create(
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 874, in save
+    self.save_base(
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 966, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1167, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1218, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: relation "api_loginhistory" does not exist
+LINE 1: INSERT INTO "api_loginhistory" ("id", "user_id", "login_time...
+                    ^
+
+ERROR 2026-01-15 19:53:05,860 log 72206 137235127076544 "POST /api/auth/login/ HTTP/1.1" 500 27235
+ERROR 2026-01-15 19:53:31,001 log 72206 137235127076544 Internal Server Error: /api/auth/login/
+Traceback (most recent call last):
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedTable: relation "api_loginhistory" does not exist
+LINE 1: INSERT INTO "api_loginhistory" ("id", "user_id", "login_time...
+                    ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/backend/api/views/auth_views.py", line 113, in post
+    LoginHistory.objects.create(
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 874, in save
+    self.save_base(
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 966, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1167, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1218, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.ProgrammingError: relation "api_loginhistory" does not exist
+LINE 1: INSERT INTO "api_loginhistory" ("id", "user_id", "login_time...
+                    ^
+
+ERROR 2026-01-15 19:53:31,003 log 72206 137235127076544 "POST /api/auth/login/ HTTP/1.1" 500 27235
+INFO 2026-01-15 20:01:07,958 autoreload 78326 125285769347200 Watching for file changes with StatReloader
+INFO 2026-01-15 20:01:34,462 autoreload 79071 133253659979904 Watching for file changes with StatReloader
+INFO 2026-01-15 20:02:08,107 autoreload 79442 130248755351680 Watching for file changes with StatReloader
+INFO 2026-01-15 20:03:18,092 autoreload 79071 133253659979904 /home/vishnu-kumar-k/IntelliQuery/backend/api/migrations/__init__.py changed, reloading.
+INFO 2026-01-15 20:03:18,879 autoreload 80181 135676889567360 Watching for file changes with StatReloader
+INFO 2026-01-15 20:03:25,706 autoreload 80283 124919186325632 Watching for file changes with StatReloader
+INFO 2026-01-15 20:05:23,300 autoreload 81606 139159733297280 Watching for file changes with StatReloader
+INFO 2026-01-15 20:05:41,491 logging_config 81606 139158706194112 Login successful: user=vishnu, ip=127.0.0.1
+INFO 2026-01-15 20:05:41,491 auth_views 81606 139158706194112 User logged in: vishnu
+INFO 2026-01-15 20:05:41,497 log 81606 139158706194112 "POST /api/auth/login/ HTTP/1.1" 200 972
+INFO 2026-01-15 20:05:41,579 log 81606 139158706194112 "OPTIONS /api/chat/sessions/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:05:41,580 log 81606 139158695708352 "OPTIONS /api/connections/ HTTP/1.1" 200 0
+WARNING 2026-01-15 20:05:41,582 log 81606 139158706194112 Unauthorized: /api/chat/sessions/
+WARNING 2026-01-15 20:05:41,583 log 81606 139158695708352 Unauthorized: /api/connections/
+INFO 2026-01-15 20:05:41,583 log 81606 139158605530816 "OPTIONS /api/connections/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:05:41,583 log 81606 139158616016576 "OPTIONS /api/chat/sessions/ HTTP/1.1" 200 0
+WARNING 2026-01-15 20:05:41,584 log 81606 139158706194112 "GET /api/chat/sessions/ HTTP/1.1" 401 172
+INFO 2026-01-15 20:05:41,584 log 81606 139158595045056 "OPTIONS /api/connections/ HTTP/1.1" 200 0
+WARNING 2026-01-15 20:05:41,584 log 81606 139158695708352 "GET /api/connections/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:05:41,587 log 81606 139158605530816 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:05:41,588 log 81606 139158616016576 Unauthorized: /api/chat/sessions/
+INFO 2026-01-15 20:05:41,588 log 81606 139158584559296 "OPTIONS /api/connections/ HTTP/1.1" 200 0
+WARNING 2026-01-15 20:05:41,589 log 81606 139158595045056 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:05:41,590 log 81606 139158605530816 "GET /api/connections/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:05:41,590 log 81606 139158616016576 "GET /api/chat/sessions/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:05:41,591 log 81606 139158584559296 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:05:41,591 log 81606 139158595045056 "GET /api/connections/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:05:41,591 log 81606 139158584559296 "GET /api/connections/ HTTP/1.1" 401 172
+INFO 2026-01-15 20:05:41,628 log 81606 139158706194112 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:05:41,628 log 81606 139158695708352 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:05:41,634 log 81606 139158616016576 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:05:41,636 log 81606 139158605530816 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:05:41,636 log 81606 139158584559296 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:05:41,637 log 81606 139158595045056 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+WARNING 2026-01-15 20:05:41,672 log 81606 139158706194112 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:05:41,673 log 81606 139158695708352 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:05:41,673 log 81606 139158706194112 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:05:41,673 log 81606 139158695708352 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:05:41,678 log 81606 139158616016576 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:05:41,784 log 81606 139158595045056 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:05:41,785 log 81606 139158584559296 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:05:41,785 log 81606 139158605530816 Unauthorized: /api/auth/token/refresh/
+INFO 2026-01-15 20:06:08,230 logging_config 81606 139158706194112 Login successful: user=vishnu, ip=127.0.0.1
+INFO 2026-01-15 20:06:08,230 auth_views 81606 139158706194112 User logged in: vishnu
+INFO 2026-01-15 20:06:08,234 log 81606 139158706194112 "POST /api/auth/login/ HTTP/1.1" 200 972
+WARNING 2026-01-15 20:06:08,322 log 81606 139158706194112 Unauthorized: /api/chat/sessions/
+WARNING 2026-01-15 20:06:08,323 log 81606 139158695708352 Unauthorized: /api/chat/sessions/
+WARNING 2026-01-15 20:06:08,324 log 81606 139158605530816 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:06:08,326 log 81606 139158584559296 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:06:08,327 log 81606 139158595045056 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:06:08,328 log 81606 139158616016576 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:06:08,329 log 81606 139158706194112 "GET /api/chat/sessions/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:06:08,329 log 81606 139158695708352 "GET /api/chat/sessions/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:06:08,329 log 81606 139158605530816 "GET /api/connections/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:06:08,330 log 81606 139158584559296 "GET /api/connections/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:06:08,330 log 81606 139158595045056 "GET /api/connections/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:06:08,330 log 81606 139158616016576 "GET /api/connections/ HTTP/1.1" 401 172
+INFO 2026-01-15 20:06:08,339 log 81606 139158706194112 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:06:08,340 log 81606 139158695708352 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:06:08,344 log 81606 139158605530816 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:06:08,344 log 81606 139158595045056 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:06:08,344 log 81606 139158584559296 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:06:08,344 log 81606 139158616016576 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+WARNING 2026-01-15 20:06:08,382 log 81606 139158706194112 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:06:08,383 log 81606 139158706194112 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:06:08,387 log 81606 139158695708352 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:06:08,388 log 81606 139158605530816 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:06:08,389 log 81606 139158595045056 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:06:08,390 log 81606 139158584559296 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:06:08,390 log 81606 139158616016576 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:06:08,391 log 81606 139158695708352 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:06:08,391 log 81606 139158605530816 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:06:08,391 log 81606 139158595045056 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:06:08,392 log 81606 139158584559296 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:06:08,392 log 81606 139158616016576 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+INFO 2026-01-15 20:07:07,216 logging_config 81606 139158706194112 Login successful: user=vishnu, ip=127.0.0.1
+INFO 2026-01-15 20:07:07,216 auth_views 81606 139158706194112 User logged in: vishnu
+INFO 2026-01-15 20:07:07,220 log 81606 139158706194112 "POST /api/auth/login/ HTTP/1.1" 200 972
+WARNING 2026-01-15 20:07:07,299 log 81606 139158706194112 Unauthorized: /api/chat/sessions/
+WARNING 2026-01-15 20:07:07,301 log 81606 139158616016576 Unauthorized: /api/chat/sessions/
+WARNING 2026-01-15 20:07:07,302 log 81606 139158584559296 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:07:07,302 log 81606 139158706194112 "GET /api/chat/sessions/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:07:07,304 log 81606 139158595045056 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:07:07,305 log 81606 139158605530816 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:07:07,305 log 81606 139158616016576 "GET /api/chat/sessions/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:07:07,306 log 81606 139158695708352 Unauthorized: /api/connections/
+WARNING 2026-01-15 20:07:07,307 log 81606 139158584559296 "GET /api/connections/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:07:07,307 log 81606 139158595045056 "GET /api/connections/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:07:07,308 log 81606 139158605530816 "GET /api/connections/ HTTP/1.1" 401 172
+WARNING 2026-01-15 20:07:07,308 log 81606 139158695708352 "GET /api/connections/ HTTP/1.1" 401 172
+INFO 2026-01-15 20:07:07,319 log 81606 139158706194112 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:07:07,319 log 81606 139158616016576 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:07:07,320 log 81606 139158584559296 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:07:07,321 log 81606 139158595045056 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:07:07,321 log 81606 139158695708352 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:07:07,322 log 81606 139158605530816 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+WARNING 2026-01-15 20:07:07,362 log 81606 139158706194112 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:07:07,363 log 81606 139158584559296 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:07:07,364 log 81606 139158595045056 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:07:07,364 log 81606 139158616016576 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:07:07,364 log 81606 139158706194112 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:07:07,365 log 81606 139158605530816 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:07:07,366 log 81606 139158695708352 Unauthorized: /api/auth/token/refresh/
+WARNING 2026-01-15 20:07:07,366 log 81606 139158584559296 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:07:07,366 log 81606 139158595045056 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:07:07,367 log 81606 139158616016576 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:07:07,367 log 81606 139158605530816 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+WARNING 2026-01-15 20:07:07,367 log 81606 139158695708352 "POST /api/auth/token/refresh/ HTTP/1.1" 401 54
+INFO 2026-01-15 20:09:02,281 autoreload 84749 125178887049344 Watching for file changes with StatReloader
+INFO 2026-01-15 20:09:16,854 logging_config 84749 125177859933888 Login successful: user=vishnu, ip=127.0.0.1
+INFO 2026-01-15 20:09:16,854 auth_views 84749 125177859933888 User logged in: vishnu
+INFO 2026-01-15 20:09:16,863 log 84749 125177859933888 "POST /api/auth/login/ HTTP/1.1" 200 961
+INFO 2026-01-15 20:09:16,997 log 84749 125177859933888 "GET /api/chat/sessions/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:17,001 log 84749 125177849448128 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:17,005 log 84749 125177759270592 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:17,005 log 84749 125177838962368 "GET /api/chat/sessions/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:17,009 log 84749 125177748784832 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:17,010 log 84749 125177738299072 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:22,446 log 84749 125177849448128 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:22,448 log 84749 125177859933888 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:24,713 log 84749 125177859933888 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:24,714 log 84749 125177759270592 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:36,016 log 84749 125177838962368 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:09:36,016 log 84749 125177859933888 "GET /api/chat/sessions/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:11:36,736 autoreload 84749 125178887049344 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/mongo_agent.py changed, reloading.
+INFO 2026-01-15 20:11:37,715 autoreload 86280 127994676293760 Watching for file changes with StatReloader
+INFO 2026-01-15 20:11:57,283 autoreload 86280 127994676293760 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:11:58,156 autoreload 86579 132974637142144 Watching for file changes with StatReloader
+INFO 2026-01-15 20:12:41,319 autoreload 86579 132974637142144 /home/vishnu-kumar-k/IntelliQuery/backend/api/utils/db.py changed, reloading.
+INFO 2026-01-15 20:12:42,166 autoreload 87080 123607944138880 Watching for file changes with StatReloader
+INFO 2026-01-15 20:13:10,965 autoreload 87080 123607944138880 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/mongo_agent.py changed, reloading.
+INFO 2026-01-15 20:13:11,736 autoreload 87433 125349962711168 Watching for file changes with StatReloader
+INFO 2026-01-15 20:14:07,273 autoreload 88113 124585912430720 Watching for file changes with StatReloader
+INFO 2026-01-15 20:14:16,296 log 88113 124584886011584 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:14:16,296 log 88113 124584875525824 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:14:16,324 log 88113 124584886011584 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:14:16,325 log 88113 124584875525824 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:14:16,571 log 88113 124584865040064 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:14:16,571 log 88113 124584886011584 "GET /api/chat/sessions/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:14:16,571 log 88113 124584774862528 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:14:16,571 log 88113 124584785348288 "GET /api/chat/sessions/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:14:16,571 log 88113 124584875525824 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:14:16,576 log 88113 124584764376768 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:14:20,593 log 88113 124584875525824 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:14:20,593 log 88113 124584886011584 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:14:28,227 chat_views 88113 124584875525824 Chat session created: user=vishnu, session_id=b3e957be-8c1d-4d97-91d8-edfddb6ac099, type=sql
+INFO 2026-01-15 20:14:28,230 log 88113 124584875525824 "POST /api/chat/sessions/ HTTP/1.1" 201 270
+INFO 2026-01-15 20:14:28,295 log 88113 124584865040064 "OPTIONS /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:14:28,295 log 88113 124584785348288 "OPTIONS /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/messages/ HTTP/1.1" 200 0
+WARNING 2026-01-15 20:14:28,303 log 88113 124584774862528 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/messages/
+WARNING 2026-01-15 20:14:28,307 log 88113 124584764376768 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/messages/
+WARNING 2026-01-15 20:14:28,308 log 88113 124584774862528 "GET /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/messages/ HTTP/1.1" 404 7887
+WARNING 2026-01-15 20:14:28,308 log 88113 124584764376768 "GET /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/messages/ HTTP/1.1" 404 7887
+INFO 2026-01-15 20:14:28,313 log 88113 124584886011584 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:14:28,314 log 88113 124584875525824 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:14:34,184 log 88113 124584774862528 "OPTIONS /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 200 0
+WARNING 2026-01-15 20:14:34,189 log 88113 124584764376768 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:14:34,189 log 88113 124584764376768 "PATCH /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7862
+INFO 2026-01-15 20:18:19,911 log 88113 124584764376768 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:18:19,911 log 88113 124584774862528 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:18:20,003 log 88113 124584865040064 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:18:20,005 log 88113 124584774862528 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:18:20,005 log 88113 124584785348288 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:18:20,005 log 88113 124584875525824 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:18:20,006 log 88113 124584764376768 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:18:20,006 log 88113 124584753891008 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:18:33,347 log 88113 124584764376768 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:18:33,347 log 88113 124584774862528 "GET /api/connections/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:19:33,429 log 88113 124584764376768 "OPTIONS /api/connections/test/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:19:33,499 logging_config 88113 124584774862528 DB connection successful: user_id=1, type=postgresql, host=localhost, database=mydb
+INFO 2026-01-15 20:19:33,500 log 88113 124584774862528 "POST /api/connections/test/ HTTP/1.1" 200 298
+INFO 2026-01-15 20:19:43,820 db_views 88113 124584764376768 Database connection created: user=vishnu, name=mydb-connection, type=postgresql
+INFO 2026-01-15 20:19:43,821 log 88113 124584764376768 "POST /api/connections/ HTTP/1.1" 201 374
+INFO 2026-01-15 20:19:46,240 log 88113 124584774862528 "GET /api/connections/ HTTP/1.1" 200 376
+INFO 2026-01-15 20:19:46,240 log 88113 124584764376768 "GET /api/connections/ HTTP/1.1" 200 376
+INFO 2026-01-15 20:19:48,130 log 88113 124584774862528 "GET /api/connections/ HTTP/1.1" 200 376
+INFO 2026-01-15 20:19:48,130 log 88113 124584764376768 "GET /api/connections/ HTTP/1.1" 200 376
+INFO 2026-01-15 20:19:57,299 log 88113 124584774862528 "OPTIONS /api/query/sql/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:20:03,016 _client 88113 124584764376768 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 20:20:03,023 logging_config 88113 124584764376768 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'what tables are there', 'status': 'success', 'generated_query': 'SHOW TABLES', 'execution_time_ms': 5708}
+INFO 2026-01-15 20:20:03,023 query_views 88113 124584764376768 SQL query processed: user=vishnu, mode=generation, time_ms=5708
+INFO 2026-01-15 20:20:03,024 log 88113 124584764376768 "POST /api/query/sql/ HTTP/1.1" 200 191
+INFO 2026-01-15 20:23:08,377 autoreload 88113 124585912430720 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 20:23:09,214 autoreload 93065 136136389382272 Watching for file changes with StatReloader
+INFO 2026-01-15 20:23:19,569 autoreload 93065 136136389382272 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 20:23:20,321 autoreload 93273 138679371337856 Watching for file changes with StatReloader
+INFO 2026-01-15 20:23:36,835 autoreload 93273 138679371337856 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 20:23:37,222 autoreload 93536 129885970210944 Watching for file changes with StatReloader
+INFO 2026-01-15 20:27:03,385 autoreload 93536 129885970210944 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 20:27:03,822 autoreload 95895 136597586350208 Watching for file changes with StatReloader
+INFO 2026-01-15 20:27:33,219 autoreload 96265 133034507841664 Watching for file changes with StatReloader
+INFO 2026-01-15 20:27:58,867 autoreload 96265 133034507841664 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 20:27:59,308 autoreload 96551 135139812819072 Watching for file changes with StatReloader
+INFO 2026-01-15 20:28:50,694 logging_config 96551 135138786674368 Login successful: user=vishnu, ip=127.0.0.1
+INFO 2026-01-15 20:28:50,694 auth_views 96551 135138786674368 User logged in: vishnu
+INFO 2026-01-15 20:28:50,700 log 96551 135138786674368 "POST /api/auth/login/ HTTP/1.1" 200 961
+INFO 2026-01-15 20:28:50,859 log 96551 135138786674368 "OPTIONS /api/chat/sessions/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:28:50,859 log 96551 135138776188608 "OPTIONS /api/chat/sessions/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:28:50,860 log 96551 135138755217088 "OPTIONS /api/connections/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:28:50,860 log 96551 135138765702848 "OPTIONS /api/connections/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:28:50,882 log 96551 135138776188608 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:28:50,883 log 96551 135138765702848 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:28:50,885 log 96551 135138786674368 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:28:50,888 log 96551 135138755217088 "GET /api/connections/ HTTP/1.1" 200 401
+WARNING 2026-01-15 20:28:55,062 log 96551 135138786674368 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:28:55,062 log 96551 135138786674368 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+WARNING 2026-01-15 20:28:55,761 log 96551 135138786674368 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:28:55,761 log 96551 135138786674368 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+WARNING 2026-01-15 20:28:57,371 log 96551 135138786674368 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:28:57,371 log 96551 135138786674368 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+WARNING 2026-01-15 20:28:57,591 log 96551 135138786674368 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:28:57,591 log 96551 135138786674368 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+WARNING 2026-01-15 20:29:00,041 log 96551 135138786674368 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:29:00,041 log 96551 135138786674368 "PATCH /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7862
+WARNING 2026-01-15 20:29:02,464 log 96551 135138786674368 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:29:02,465 log 96551 135138786674368 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+WARNING 2026-01-15 20:29:02,670 log 96551 135138786674368 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:29:02,670 log 96551 135138786674368 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+WARNING 2026-01-15 20:29:03,061 log 96551 135138786674368 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:29:03,062 log 96551 135138786674368 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+INFO 2026-01-15 20:29:08,191 log 96551 135138786674368 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:29:08,209 log 96551 135138786674368 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:29:08,268 log 96551 135138786674368 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:29:08,333 log 96551 135138765702848 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:29:08,337 log 96551 135138786674368 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:29:08,345 log 96551 135138776188608 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:29:08,349 log 96551 135138755217088 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:29:10,503 log 96551 135138765702848 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:29:10,503 log 96551 135138786674368 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:29:11,420 log 96551 135138776188608 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:29:11,420 log 96551 135138786674368 "GET /api/connections/ HTTP/1.1" 200 401
+WARNING 2026-01-15 20:30:20,302 log 96551 135138786674368 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:30:20,303 log 96551 135138786674368 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+WARNING 2026-01-15 20:30:20,887 log 96551 135138786674368 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:30:20,887 log 96551 135138786674368 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+INFO 2026-01-15 20:30:23,011 log 96551 135138755217088 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:30:23,011 log 96551 135138786674368 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:30:23,098 log 96551 135138755217088 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:30:23,101 log 96551 135138776188608 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:30:23,101 log 96551 135138765702848 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:30:23,102 log 96551 135138786674368 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:30:26,033 log 96551 135138786674368 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:30:26,033 log 96551 135138755217088 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:30:45,111 autoreload 96551 135139812819072 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 20:30:45,902 autoreload 98662 124593369964672 Watching for file changes with StatReloader
+WARNING 2026-01-15 20:30:51,867 log 98662 124592343484096 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:30:51,868 log 98662 124592343484096 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+INFO 2026-01-15 20:33:45,205 log 98662 124592343484096 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:33:45,205 log 98662 124592332998336 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:33:45,278 log 98662 124592332998336 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:33:45,279 log 98662 124592343484096 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:33:45,286 log 98662 124592234432192 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:33:45,287 log 98662 124592322512576 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:34:08,678 log 98662 124592332998336 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:34:23,645 log 98662 124592343484096 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:36:26,140 log 98662 124592343484096 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:36:26,142 log 98662 124592332998336 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:36:26,219 log 98662 124592332998336 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:36:26,219 log 98662 124592234432192 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:36:26,220 log 98662 124592343484096 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:36:26,220 log 98662 124592322512576 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:36:53,529 log 98662 124592332998336 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:37:24,299 log 98662 124592332998336 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:37:24,300 log 98662 124592343484096 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:37:40,932 log 98662 124592332998336 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:37:40,932 log 98662 124592343484096 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:37:53,252 log 98662 124592332998336 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:37:53,252 log 98662 124592343484096 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:38:10,993 log 98662 124592332998336 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:38:10,993 log 98662 124592343484096 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:38:32,008 log 98662 124592343484096 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:38:32,008 log 98662 124592332998336 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:38:32,086 log 98662 124592343484096 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:38:32,093 log 98662 124592332998336 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:38:32,100 log 98662 124592322512576 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:38:32,101 log 98662 124592234432192 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:39:28,636 log 98662 124592343484096 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:39:28,636 log 98662 124592332998336 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:39:28,705 log 98662 124592332998336 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:39:28,705 log 98662 124592343484096 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:39:28,708 log 98662 124592234432192 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:39:28,713 log 98662 124592322512576 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:41:44,270 log 98662 124592234432192 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:41:44,270 log 98662 124592343484096 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:41:44,346 log 98662 124592343484096 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:41:44,346 log 98662 124592234432192 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+INFO 2026-01-15 20:41:44,348 log 98662 124592322512576 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:41:44,348 log 98662 124592332998336 "GET /api/chat/sessions/ HTTP/1.1" 200 278
+WARNING 2026-01-15 20:41:45,515 log 98662 124592343484096 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/
+WARNING 2026-01-15 20:41:45,515 log 98662 124592343484096 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 404 7863
+INFO 2026-01-15 20:41:47,672 log 98662 124592343484096 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:41:47,672 log 98662 124592234432192 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:41:51,574 log 98662 124592234432192 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:41:51,576 log 98662 124592343484096 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:41:52,110 log 98662 124592343484096 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:41:52,111 log 98662 124592234432192 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:42:02,982 _client 98662 124592343484096 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 20:42:03,017 query_views 98662 124592343484096 Auto-created chat session: 47bf2fa7-1007-4e92-b689-e1b6e3501627 with title: find all tables
+INFO 2026-01-15 20:42:03,020 logging_config 98662 124592343484096 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'find all tables', 'status': 'success', 'generated_query': "SELECT table_name FROM information_schema.tables WHERE table_schema = 'public';", 'execution_time_ms': 2201}
+INFO 2026-01-15 20:42:03,020 query_views 98662 124592343484096 SQL query processed: user=vishnu, mode=generation, time_ms=2201
+INFO 2026-01-15 20:42:03,021 log 98662 124592343484096 "POST /api/query/sql/ HTTP/1.1" 200 447
+INFO 2026-01-15 20:44:27,341 log 98662 124592343484096 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:44:27,359 log 98662 124592343484096 "GET /api/connections/ HTTP/1.1" 200 401
+ERROR 2026-01-15 20:44:41,137 db_views 98662 124592343484096 Connection test failed: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "vishnu"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "vishnu"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+ERROR 2026-01-15 20:44:41,137 logging_config 98662 124592343484096 DB connection failed: user_id=1, type=postgresql, host=localhost, database=dsafgdsg, error=(psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "vishnu"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "vishnu"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+WARNING 2026-01-15 20:44:41,138 log 98662 124592343484096 Bad Request: /api/connections/test/
+WARNING 2026-01-15 20:44:41,138 log 98662 124592343484096 "POST /api/connections/test/ HTTP/1.1" 400 397
+ERROR 2026-01-15 20:44:43,431 db_views 98662 124592343484096 Connection test failed: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "vishnu"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "vishnu"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+ERROR 2026-01-15 20:44:43,431 logging_config 98662 124592343484096 DB connection failed: user_id=1, type=postgresql, host=localhost, database=dsafgdsg, error=(psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "vishnu"
+connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user "vishnu"
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+WARNING 2026-01-15 20:44:43,431 log 98662 124592343484096 Bad Request: /api/connections/test/
+WARNING 2026-01-15 20:44:43,431 log 98662 124592343484096 "POST /api/connections/test/ HTTP/1.1" 400 397
+INFO 2026-01-15 20:45:37,821 autoreload 98662 124593369964672 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:45:38,844 autoreload 108023 123591109095552 Watching for file changes with StatReloader
+INFO 2026-01-15 20:45:51,708 log 108023 123590083086016 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:45:51,731 log 108023 123590083086016 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:45:51,824 log 108023 123590083086016 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:45:51,828 log 108023 123590072600256 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:45:52,019 log 108023 123590062114496 "GET /api/chat/sessions/ HTTP/1.1" 200 709
+INFO 2026-01-15 20:45:52,041 log 108023 123590062114496 "GET /api/chat/sessions/ HTTP/1.1" 200 709
+INFO 2026-01-15 20:46:44,911 log 108023 123590083086016 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:46:44,911 log 108023 123590062114496 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:46:44,972 log 108023 123590083086016 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:46:44,978 log 108023 123590051628736 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:46:44,979 log 108023 123590062114496 "GET /api/chat/sessions/ HTTP/1.1" 200 709
+INFO 2026-01-15 20:46:44,984 log 108023 123590072600256 "GET /api/chat/sessions/ HTTP/1.1" 200 709
+INFO 2026-01-15 20:46:45,817 autoreload 108023 123591109095552 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:46:46,595 autoreload 108927 136976209440896 Watching for file changes with StatReloader
+INFO 2026-01-15 20:47:42,271 autoreload 110484 124211736825984 Watching for file changes with StatReloader
+INFO 2026-01-15 20:47:52,386 log 110484 124210701665984 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:47:52,386 log 110484 124210712151744 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 20:47:52,576 log 110484 124210712151744 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:47:52,577 log 110484 124210680694464 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:47:52,579 log 110484 124210701665984 "GET /api/chat/sessions/ HTTP/1.1" 200 709
+INFO 2026-01-15 20:47:52,580 log 110484 124210691180224 "GET /api/chat/sessions/ HTTP/1.1" 200 709
+INFO 2026-01-15 20:47:55,336 log 110484 124210712151744 "OPTIONS /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:47:55,336 log 110484 124210680694464 "OPTIONS /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/ HTTP/1.1" 200 0
+WARNING 2026-01-15 20:47:55,344 log 110484 124210712151744 Not Found: /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/
+WARNING 2026-01-15 20:47:55,347 log 110484 124210680694464 Not Found: /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/
+WARNING 2026-01-15 20:47:55,347 log 110484 124210712151744 "GET /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/ HTTP/1.1" 404 7887
+WARNING 2026-01-15 20:47:55,347 log 110484 124210680694464 "GET /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/ HTTP/1.1" 404 7887
+INFO 2026-01-15 20:47:55,351 log 110484 124210701665984 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:47:55,355 log 110484 124210691180224 "GET /api/connections/ HTTP/1.1" 200 401
+WARNING 2026-01-15 20:48:07,397 log 110484 124210712151744 Not Found: /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/messages/
+WARNING 2026-01-15 20:48:07,397 log 110484 124210712151744 "GET /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/messages/ HTTP/1.1" 404 7887
+WARNING 2026-01-15 20:48:08,102 log 110484 124210680694464 Not Found: /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/
+WARNING 2026-01-15 20:48:08,102 log 110484 124210680694464 "GET /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/ HTTP/1.1" 404 7887
+INFO 2026-01-15 20:48:59,792 _client 110484 124210712151744 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 20:48:59,805 query_views 110484 124210712151744 Auto-created chat session: c4a11690-367a-43f5-ac98-44faf9a7d925 with title: find all tables
+INFO 2026-01-15 20:48:59,815 logging_config 110484 124210712151744 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'find all tables', 'status': 'success', 'generated_query': "SELECT name\nFROM sqlite_master\nWHERE type='table';", 'execution_time_ms': 1334}
+INFO 2026-01-15 20:48:59,815 query_views 110484 124210712151744 SQL query processed: user=vishnu, mode=generation, time_ms=1334
+INFO 2026-01-15 20:48:59,818 log 110484 124210712151744 "POST /api/query/sql/ HTTP/1.1" 200 538
+INFO 2026-01-15 20:49:02,789 autoreload 110484 124211736825984 /home/vishnu-kumar-k/IntelliQuery/backend/api/urls.py changed, reloading.
+INFO 2026-01-15 20:49:03,631 autoreload 111510 133344445968512 Watching for file changes with StatReloader
+INFO 2026-01-15 20:49:21,104 autoreload 111510 133344445968512 /home/vishnu-kumar-k/IntelliQuery/backend/api/urls.py changed, reloading.
+INFO 2026-01-15 20:49:21,842 autoreload 111777 126127848788096 Watching for file changes with StatReloader
+INFO 2026-01-15 20:49:25,807 log 111777 126126823311040 "GET /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:49:26,886 log 111777 126126823311040 "GET /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/messages/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:49:27,576 log 111777 126126823311040 "GET /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:52:32,053 autoreload 111777 126127848788096 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:52:33,027 autoreload 113611 137275018072192 Watching for file changes with StatReloader
+INFO 2026-01-15 20:53:35,997 autoreload 113611 137275018072192 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:53:36,583 autoreload 114376 126038323937408 Watching for file changes with StatReloader
+INFO 2026-01-15 20:54:25,620 autoreload 115033 132636044587136 Watching for file changes with StatReloader
+INFO 2026-01-15 20:55:47,311 autoreload 115033 132636044587136 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:55:48,175 autoreload 115859 138430280618112 Watching for file changes with StatReloader
+INFO 2026-01-15 20:56:06,858 autoreload 115859 138430280618112 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:56:07,870 autoreload 116156 131521722282112 Watching for file changes with StatReloader
+INFO 2026-01-15 20:56:41,303 autoreload 116156 131521722282112 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:56:41,871 autoreload 116489 127824137064576 Watching for file changes with StatReloader
+INFO 2026-01-15 20:56:56,124 autoreload 116489 127824137064576 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:56:56,652 autoreload 116681 126679631179904 Watching for file changes with StatReloader
+INFO 2026-01-15 20:57:25,422 autoreload 116681 126679631179904 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:57:25,999 autoreload 117042 133202036211840 Watching for file changes with StatReloader
+INFO 2026-01-15 20:57:41,483 autoreload 117042 133202036211840 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:57:42,435 autoreload 117309 129822036525184 Watching for file changes with StatReloader
+INFO 2026-01-15 20:57:52,766 autoreload 117309 129822036525184 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 20:57:53,530 autoreload 117503 136798570205312 Watching for file changes with StatReloader
+INFO 2026-01-15 20:58:00,752 logging_config 117503 136797543728832 Login successful: user=vishnu, ip=127.0.0.1
+INFO 2026-01-15 20:58:00,752 auth_views 117503 136797543728832 User logged in: vishnu
+INFO 2026-01-15 20:58:00,758 log 117503 136797543728832 "POST /api/auth/login/ HTTP/1.1" 200 961
+INFO 2026-01-15 20:58:00,850 log 117503 136797447259840 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:58:00,855 log 117503 136797543728832 "GET /api/chat/sessions/ HTTP/1.1" 200 1218
+INFO 2026-01-15 20:58:00,855 log 117503 136797457745600 "GET /api/chat/sessions/ HTTP/1.1" 200 1218
+INFO 2026-01-15 20:58:00,871 log 117503 136797447259840 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 20:58:02,836 log 117503 136797543728832 "OPTIONS /api/chat/sessions/c4a11690-367a-43f5-ac98-44faf9a7d925/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 20:58:02,853 log 117503 136797457745600 "GET /api/chat/sessions/c4a11690-367a-43f5-ac98-44faf9a7d925/messages/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:58:03,871 log 117503 136797543728832 "GET /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/ HTTP/1.1" 200 2
+INFO 2026-01-15 20:58:15,723 sql_engine 117503 136797457745600 Processing natural language query: find all tables...
+INFO 2026-01-15 20:58:37,651 _client 117503 136797457745600 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 20:58:37,657 sql_engine 117503 136797457745600 Generated SQL: SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'
+INFO 2026-01-15 20:58:37,667 logging_config 117503 136797457745600 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'find all tables', 'status': 'success', 'generated_query': "SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'", 'execution_time_ms': 21960}
+INFO 2026-01-15 20:58:37,667 query_views 117503 136797457745600 SQL query processed: user=vishnu, mode=generation, time_ms=21960
+INFO 2026-01-15 20:58:37,668 log 117503 136797457745600 "POST /api/query/sql/ HTTP/1.1" 200 348
+INFO 2026-01-15 21:00:09,665 autoreload 117503 136798570205312 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 21:00:10,677 autoreload 118893 139355692732544 Watching for file changes with StatReloader
+INFO 2026-01-15 21:01:16,365 autoreload 118893 139355692732544 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 21:01:17,116 autoreload 119512 134939156054144 Watching for file changes with StatReloader
+INFO 2026-01-15 21:01:27,885 sql_engine 119512 134938129073856 Processing natural language query: find all tables...
+INFO 2026-01-15 21:01:28,614 _client 119512 134938129073856 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:01:28,619 sql_engine 119512 134938129073856 Generated SQL: SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'
+INFO 2026-01-15 21:01:28,631 logging_config 119512 134938129073856 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'find all tables', 'status': 'success', 'generated_query': "SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'", 'execution_time_ms': 759}
+INFO 2026-01-15 21:01:28,631 query_views 119512 134938129073856 SQL query processed: user=vishnu, mode=generation, time_ms=759
+INFO 2026-01-15 21:01:28,632 log 119512 134938129073856 "POST /api/query/sql/ HTTP/1.1" 200 576
+INFO 2026-01-15 21:02:06,277 log 119512 134938129073856 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:02:06,277 log 119512 134938114393792 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:02:06,299 log 119512 134938114393792 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:02:06,301 log 119512 134938129073856 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:02:06,434 log 119512 134938103908032 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:02:06,435 log 119512 134938093422272 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:02:06,437 log 119512 134938129073856 "GET /api/chat/sessions/ HTTP/1.1" 200 1235
+INFO 2026-01-15 21:02:06,437 log 119512 134938114393792 "GET /api/chat/sessions/ HTTP/1.1" 200 1235
+INFO 2026-01-15 21:02:11,082 sql_engine 119512 134938129073856 Processing natural language query: find all tables...
+INFO 2026-01-15 21:02:12,216 _client 119512 134938129073856 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:02:12,217 sql_engine 119512 134938129073856 Generated SQL: SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'
+INFO 2026-01-15 21:02:12,222 query_views 119512 134938129073856 Auto-created chat session: c25d81cd-5535-4a36-81db-f6b1414ef3b9 with title: find all tables
+INFO 2026-01-15 21:02:12,225 logging_config 119512 134938129073856 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'find all tables', 'status': 'success', 'generated_query': "SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'", 'execution_time_ms': 1140}
+INFO 2026-01-15 21:02:12,225 query_views 119512 134938129073856 SQL query processed: user=vishnu, mode=generation, time_ms=1140
+INFO 2026-01-15 21:02:12,226 log 119512 134938129073856 "POST /api/query/sql/ HTTP/1.1" 200 577
+INFO 2026-01-15 21:02:56,405 log 119512 134938114393792 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:03:15,383 log 119512 134938129073856 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:05:56,598 log 119512 134938129073856 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:06:04,098 sql_engine 119512 134938129073856 Processing natural language query: find all tables...
+INFO 2026-01-15 21:06:04,829 _client 119512 134938129073856 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:06:04,830 sql_engine 119512 134938129073856 Generated SQL: SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'
+INFO 2026-01-15 21:06:04,835 query_views 119512 134938129073856 Auto-created chat session: dac2afb6-9863-4466-98df-aa3a5c1b08fc with title: find all tables
+INFO 2026-01-15 21:06:04,838 logging_config 119512 134938129073856 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'find all tables', 'status': 'success', 'generated_query': "SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'", 'execution_time_ms': 736}
+INFO 2026-01-15 21:06:04,838 query_views 119512 134938129073856 SQL query processed: user=vishnu, mode=generation, time_ms=736
+INFO 2026-01-15 21:06:04,839 log 119512 134938129073856 "POST /api/query/sql/ HTTP/1.1" 200 576
+INFO 2026-01-15 21:09:11,798 sql_engine 119512 134938129073856 Processing natural language query: recommend optmizations for this db...
+INFO 2026-01-15 21:09:15,253 _client 119512 134938129073856 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:09:15,254 sql_engine 119512 134938129073856 Generated SQL: Let's go through some key optimization strategies for this database schema:
+
+1. Indexing:
+   - Ensure that foreign key columns (dno in emp and projects, essn in works_on) have indexes to speed up join queries.
+   - Create indexes on frequently queried columns such as emp.ssn, emp.dno, works_on.essn, works_on.pno, and projects.dno.
+
+2. Data Types:
+   - Use appropriate data types for boolean values; in PostgreSQL, BOOLEAN is correct.
+   - For 'addr', consider using TEXT instead of VARCHAR(50) if addresses may vary widely in length.
+   - Ensure that numeric fields like salary are appropriately typed, e.g., NUMERIC(10,2) for monetary data.
+
+3. Primary Keys and Constraints:
+   - Confirm that primary keys are appropriately defined, which they are.
+   - Add UNIQUE constraints if there are columns that must be unique beyond primary keys to prevent duplicates.
+
+4. Normalization:
+   - The current schema seems normalized, but verify if any redundancy can be eliminated, especially in address fields or names.
+
+5. Partitioning:
+   - For large tables, consider table partitioning (e.g., by department or date) to improve query performance.
+
+6. Use of Views:
+   - Create views for common join queries, such as employee-project assignments, to simplify frequent access patterns.
+
+7. Query Optimization:
+   - Use EXPLAIN ANALYZE to identify slow queries and optimize those specifically.
+
+8. Maintenance:
+   - Regularly run VACUUM and ANALYZE on PostgreSQL to keep statistics updated.
+   - Monitor index usage and drop unused indexes to reduce overhead.
+
+Would you like me to suggest specific SQL statements for creating indexes or other schema modifications?
+ERROR 2026-01-15 21:09:15,255 sql_engine 119512 134938129073856 SQL execution error: (psycopg2.errors.SyntaxError) syntax error at or near "Let"
+LINE 1: Let's go through some key optimization strategies for this d...
+        ^
+
+[SQL: Let's go through some key optimization strategies for this database schema:
+
+1. Indexing:
+   - Ensure that foreign key columns (dno in emp and projects, essn in works_on) have indexes to speed up join queries.
+   - Create indexes on frequently queried columns such as emp.ssn, emp.dno, works_on.essn, works_on.pno, and projects.dno.
+
+2. Data Types:
+   - Use appropriate data types for boolean values; in PostgreSQL, BOOLEAN is correct.
+   - For 'addr', consider using TEXT instead of VARCHAR(50) if addresses may vary widely in length.
+   - Ensure that numeric fields like salary are appropriately typed, e.g., NUMERIC(10,2) for monetary data.
+
+3. Primary Keys and Constraints:
+   - Confirm that primary keys are appropriately defined, which they are.
+   - Add UNIQUE constraints if there are columns that must be unique beyond primary keys to prevent duplicates.
+
+4. Normalization:
+   - The current schema seems normalized, but verify if any redundancy can be eliminated, especially in address fields or names.
+
+5. Partitioning:
+   - For large tables, consider table partitioning (e.g., by department or date) to improve query performance.
+
+6. Use of Views:
+   - Create views for common join queries, such as employee-project assignments, to simplify frequent access patterns.
+
+7. Query Optimization:
+   - Use EXPLAIN ANALYZE to identify slow queries and optimize those specifically.
+
+8. Maintenance:
+   - Regularly run VACUUM and ANALYZE on PostgreSQL to keep statistics updated.
+   - Monitor index usage and drop unused indexes to reduce overhead.
+
+Would you like me to suggest specific SQL statements for creating indexes or other schema modifications?]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+INFO 2026-01-15 21:09:15,262 logging_config 119512 134938129073856 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'recommend optmizations for this db', 'status': 'success', 'generated_query': "Let's go through some key optimization strategies for this database schema:\n\n1. Indexing:\n   - Ensure that foreign key columns (dno in emp and projects, essn in works_on) have indexes to speed up join queries.\n   - Create indexes on frequently queried columns such as emp.ssn, emp.dno, works_on.essn, works_on.pno, and projects.dno.\n\n2. Data Types:\n   - Use appropriate data types for boolean values; in PostgreSQL, BOOLEAN is correct.\n   - For 'addr', consider using TEXT instead of VARCHAR(50) if a", 'execution_time_ms': 3458}
+INFO 2026-01-15 21:09:15,262 query_views 119512 134938129073856 SQL query processed: user=vishnu, mode=generation, time_ms=3458
+INFO 2026-01-15 21:09:15,263 log 119512 134938129073856 "POST /api/query/sql/ HTTP/1.1" 200 5764
+INFO 2026-01-15 21:13:04,303 autoreload 119512 134939156054144 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 21:13:05,410 autoreload 126002 125227392422016 Watching for file changes with StatReloader
+INFO 2026-01-15 21:13:23,973 autoreload 126002 125227392422016 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 21:13:24,830 autoreload 126252 123777360240768 Watching for file changes with StatReloader
+INFO 2026-01-15 21:13:40,278 autoreload 126252 123777360240768 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 21:13:41,038 autoreload 126511 124803062407296 Watching for file changes with StatReloader
+INFO 2026-01-15 21:14:05,795 autoreload 126511 124803062407296 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 21:14:06,866 autoreload 126856 128413055139968 Watching for file changes with StatReloader
+INFO 2026-01-15 21:14:22,450 log 126856 128412029028032 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:14:22,469 log 126856 128412029028032 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:14:22,533 log 126856 128411915781824 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:14:22,536 log 126856 128411926267584 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:14:22,552 log 126856 128412018542272 "GET /api/chat/sessions/ HTTP/1.1" 200 2192
+INFO 2026-01-15 21:14:22,552 log 126856 128411936753344 "GET /api/chat/sessions/ HTTP/1.1" 200 2192
+INFO 2026-01-15 21:14:55,114 log 126856 128411936753344 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:14:55,114 log 126856 128412018542272 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:14:55,186 log 126856 128412018542272 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:14:55,189 log 126856 128411915781824 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:14:55,197 log 126856 128411936753344 "GET /api/chat/sessions/ HTTP/1.1" 200 2192
+INFO 2026-01-15 21:14:55,199 log 126856 128412029028032 "GET /api/chat/sessions/ HTTP/1.1" 200 2192
+INFO 2026-01-15 21:14:55,778 autoreload 126856 128413055139968 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 21:14:56,606 autoreload 127583 127135750635648 Watching for file changes with StatReloader
+INFO 2026-01-15 21:15:14,772 log 127583 127134714562240 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:15:14,772 log 127583 127134725048000 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:15:14,843 log 127583 127134725048000 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:15:14,847 log 127583 127134693590720 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:15:14,857 log 127583 127134704076480 "GET /api/chat/sessions/ HTTP/1.1" 200 2192
+INFO 2026-01-15 21:15:14,857 log 127583 127134714562240 "GET /api/chat/sessions/ HTTP/1.1" 200 2192
+INFO 2026-01-15 21:15:16,782 log 127583 127134714562240 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:15:16,782 log 127583 127134704076480 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:15:16,897 log 127583 127134725048000 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:15:16,902 log 127583 127134693590720 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:15:16,910 log 127583 127134704076480 "GET /api/chat/sessions/ HTTP/1.1" 200 2192
+INFO 2026-01-15 21:15:16,910 log 127583 127134714562240 "GET /api/chat/sessions/ HTTP/1.1" 200 2192
+INFO 2026-01-15 21:15:36,240 sql_engine 127583 127134704076480 Processing natural language query: recommend db optimizations...
+INFO 2026-01-15 21:15:36,240 sql_engine 127583 127134704076480 Detected advice request, generating database recommendations...
+INFO 2026-01-15 21:16:07,429 _client 127583 127134704076480 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:16:07,438 query_views 127583 127134704076480 Auto-created chat session: 7ab6477c-cba0-4e41-8a1b-730622757d44 with title: recommend db optimizations
+INFO 2026-01-15 21:16:07,442 logging_config 127583 127134704076480 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'recommend db optimizations', 'status': 'success', 'execution_time_ms': 31219}
+INFO 2026-01-15 21:16:07,442 query_views 127583 127134704076480 SQL query processed: user=vishnu, mode=advice, time_ms=31219
+INFO 2026-01-15 21:16:07,442 log 127583 127134704076480 "POST /api/query/sql/ HTTP/1.1" 200 6688
+INFO 2026-01-15 21:18:21,064 log 127583 127134725048000 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:18:21,064 log 127583 127134704076480 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:18:21,152 log 127583 127134714562240 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:18:21,153 log 127583 127134693590720 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:18:21,166 log 127583 127134725048000 "GET /api/chat/sessions/ HTTP/1.1" 200 2709
+INFO 2026-01-15 21:18:21,166 log 127583 127134704076480 "GET /api/chat/sessions/ HTTP/1.1" 200 2709
+INFO 2026-01-15 21:18:36,584 log 127583 127134725048000 "OPTIONS /api/chat/sessions/7ab6477c-cba0-4e41-8a1b-730622757d44/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:18:36,597 log 127583 127134704076480 "GET /api/chat/sessions/7ab6477c-cba0-4e41-8a1b-730622757d44/messages/ HTTP/1.1" 200 2
+INFO 2026-01-15 21:18:39,878 log 127583 127134725048000 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:18:39,878 log 127583 127134704076480 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:18:39,946 log 127583 127134704076480 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:18:39,953 log 127583 127134693590720 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:18:39,964 log 127583 127134714562240 "GET /api/chat/sessions/ HTTP/1.1" 200 2709
+INFO 2026-01-15 21:18:39,964 log 127583 127134725048000 "GET /api/chat/sessions/ HTTP/1.1" 200 2709
+INFO 2026-01-15 21:18:42,290 log 127583 127134704076480 "OPTIONS /api/chat/sessions/7ab6477c-cba0-4e41-8a1b-730622757d44/ HTTP/1.1" 200 0
+ERROR 2026-01-15 21:18:42,318 log 127583 127134725048000 Internal Server Error: /api/chat/sessions/7ab6477c-cba0-4e41-8a1b-730622757d44/
+Traceback (most recent call last):
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/generics.py", line 295, in delete
+    return self.destroy(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/backend/api/views/chat_views.py", line 97, in destroy
+    instance = self.get_object()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/vishnu-kumar-k/IntelliQuery/venv/lib/python3.12/site-packages/rest_framework/generics.py", line 92, in get_object
+    assert lookup_url_kwarg in self.kwargs, (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected view ChatSessionDetailView to be called with a URL keyword argument named "id". Fix your URL conf, or set the `.lookup_field` attribute on the view correctly.
+ERROR 2026-01-15 21:18:42,319 log 127583 127134725048000 "DELETE /api/chat/sessions/7ab6477c-cba0-4e41-8a1b-730622757d44/ HTTP/1.1" 500 24292
+INFO 2026-01-15 21:18:55,314 sql_engine 127583 127134725048000 Processing natural language query: recommend db optmizations...
+INFO 2026-01-15 21:18:55,314 sql_engine 127583 127134725048000 Detected advice request, generating database recommendations...
+INFO 2026-01-15 21:19:21,547 _client 127583 127134725048000 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:19:21,551 query_views 127583 127134725048000 Auto-created chat session: b744680b-7811-4bf2-b33a-ec215bc5685f with title: recommend db optmizations
+INFO 2026-01-15 21:19:21,554 logging_config 127583 127134725048000 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'recommend db optmizations', 'status': 'success', 'execution_time_ms': 26237}
+INFO 2026-01-15 21:19:21,555 query_views 127583 127134725048000 SQL query processed: user=vishnu, mode=advice, time_ms=26237
+INFO 2026-01-15 21:19:21,555 log 127583 127134725048000 "POST /api/query/sql/ HTTP/1.1" 200 7661
+INFO 2026-01-15 21:23:35,747 log 127583 127134725048000 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:23:35,761 log 127583 127134725048000 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:23:39,686 log 127583 127134725048000 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:23:39,686 log 127583 127134704076480 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:25:33,684 autoreload 127583 127135750635648 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/chat_views.py changed, reloading.
+INFO 2026-01-15 21:25:34,783 autoreload 134345 127933339209856 Watching for file changes with StatReloader
+ERROR 2026-01-15 21:25:49,313 db_views 134345 127932311799488 Connection test failed: Authentication failed., full error: {'ok': 0.0, 'errmsg': 'Authentication failed.', 'code': 18, 'codeName': 'AuthenticationFailed'}
+ERROR 2026-01-15 21:25:49,314 logging_config 134345 127932311799488 DB connection failed: user_id=1, type=mongodb, host=localhost, database=intelliquery, error=Authentication failed., full error: {'ok': 0.0, 'errmsg': 'Authentication failed.', 'code': 18, 'codeName': 'AuthenticationFailed'}
+WARNING 2026-01-15 21:25:49,315 log 134345 127932311799488 Bad Request: /api/connections/test/
+WARNING 2026-01-15 21:25:49,315 log 134345 127932311799488 "POST /api/connections/test/ HTTP/1.1" 400 180
+INFO 2026-01-15 21:25:54,827 autoreload 134345 127933339209856 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/chat_views.py changed, reloading.
+INFO 2026-01-15 21:25:55,618 autoreload 134702 134071496761472 Watching for file changes with StatReloader
+INFO 2026-01-15 21:26:04,894 autoreload 134702 134071496761472 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/chat_views.py changed, reloading.
+INFO 2026-01-15 21:26:05,673 autoreload 134869 125097675845760 Watching for file changes with StatReloader
+INFO 2026-01-15 21:31:28,929 autoreload 138744 125672200790144 Watching for file changes with StatReloader
+INFO 2026-01-15 21:31:38,232 log 138744 125671175096000 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:31:38,670 logging_config 138744 125671175096000 Login successful: user=vishnu, ip=127.0.0.1
+INFO 2026-01-15 21:31:38,670 auth_views 138744 125671175096000 User logged in: vishnu
+INFO 2026-01-15 21:31:38,675 log 138744 125671175096000 "POST /api/auth/login/ HTTP/1.1" 200 961
+INFO 2026-01-15 21:31:38,799 log 138744 125671175096000 "OPTIONS /api/chat/sessions/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:31:38,800 log 138744 125671164610240 "OPTIONS /api/connections/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:31:38,825 log 138744 125671164610240 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:31:38,838 log 138744 125671175096000 "GET /api/chat/sessions/ HTTP/1.1" 200 3225
+INFO 2026-01-15 21:31:38,885 log 138744 125671164610240 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:31:38,911 log 138744 125671175096000 "GET /api/chat/sessions/ HTTP/1.1" 200 3225
+INFO 2026-01-15 21:31:40,502 log 138744 125671175096000 "OPTIONS /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:31:40,517 chat_views 138744 125671175096000 Chat session archived: session_id=b3e957be-8c1d-4d97-91d8-edfddb6ac099
+INFO 2026-01-15 21:31:40,518 log 138744 125671175096000 "DELETE /api/chat/sessions/b3e957be-8c1d-4d97-91d8-edfddb6ac099/ HTTP/1.1" 204 0
+INFO 2026-01-15 21:31:40,594 log 138744 125671175096000 "GET /api/chat/sessions/ HTTP/1.1" 200 2948
+INFO 2026-01-15 21:31:42,082 log 138744 125671175096000 "OPTIONS /api/chat/sessions/c4a11690-367a-43f5-ac98-44faf9a7d925/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:31:42,098 chat_views 138744 125671175096000 Chat session archived: session_id=c4a11690-367a-43f5-ac98-44faf9a7d925
+INFO 2026-01-15 21:31:42,099 log 138744 125671175096000 "DELETE /api/chat/sessions/c4a11690-367a-43f5-ac98-44faf9a7d925/ HTTP/1.1" 204 0
+INFO 2026-01-15 21:31:42,164 log 138744 125671175096000 "GET /api/chat/sessions/ HTTP/1.1" 200 2439
+INFO 2026-01-15 21:31:43,065 log 138744 125671175096000 "GET /api/chat/sessions/47bf2fa7-1007-4e92-b689-e1b6e3501627/messages/ HTTP/1.1" 200 2901
+INFO 2026-01-15 21:31:44,826 log 138744 125671175096000 "OPTIONS /api/chat/sessions/c25d81cd-5535-4a36-81db-f6b1414ef3b9/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:31:44,841 log 138744 125671175096000 "GET /api/chat/sessions/c25d81cd-5535-4a36-81db-f6b1414ef3b9/messages/ HTTP/1.1" 200 1012
+INFO 2026-01-15 21:31:45,740 log 138744 125671175096000 "OPTIONS /api/chat/sessions/dac2afb6-9863-4466-98df-aa3a5c1b08fc/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:31:45,757 log 138744 125671175096000 "GET /api/chat/sessions/dac2afb6-9863-4466-98df-aa3a5c1b08fc/messages/ HTTP/1.1" 200 10722
+INFO 2026-01-15 21:31:47,430 log 138744 125671175096000 "OPTIONS /api/chat/sessions/7ab6477c-cba0-4e41-8a1b-730622757d44/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:31:47,446 log 138744 125671175096000 "GET /api/chat/sessions/7ab6477c-cba0-4e41-8a1b-730622757d44/messages/ HTTP/1.1" 200 10208
+INFO 2026-01-15 21:31:48,626 log 138744 125671175096000 "OPTIONS /api/chat/sessions/b744680b-7811-4bf2-b33a-ec215bc5685f/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:31:48,643 log 138744 125671175096000 "GET /api/chat/sessions/b744680b-7811-4bf2-b33a-ec215bc5685f/messages/ HTTP/1.1" 200 11667
+INFO 2026-01-15 21:31:50,467 log 138744 125671076529856 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:31:50,468 log 138744 125671175096000 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:31:50,468 log 138744 125671164610240 "GET /api/chat/sessions/b744680b-7811-4bf2-b33a-ec215bc5685f/messages/ HTTP/1.1" 200 11667
+INFO 2026-01-15 21:31:50,468 log 138744 125671066044096 "GET /api/chat/sessions/b744680b-7811-4bf2-b33a-ec215bc5685f/messages/ HTTP/1.1" 200 11667
+INFO 2026-01-15 21:31:55,781 log 138744 125671164610240 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:31:55,781 log 138744 125671175096000 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:31:57,461 log 138744 125671164610240 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:31:57,461 log 138744 125671066044096 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:32:00,976 log 138744 125671175096000 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:32:00,976 log 138744 125671164610240 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:32:04,899 log 138744 125671175096000 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:32:04,899 log 138744 125671066044096 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:32:05,975 log 138744 125671164610240 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:32:05,975 log 138744 125671175096000 "GET /api/connections/ HTTP/1.1" 200 401
+INFO 2026-01-15 21:35:28,201 logging_config 138744 125671175096000 DB connection successful: user_id=1, type=mongodb, host=localhost, database=intelliquery
+INFO 2026-01-15 21:35:28,202 log 138744 125671175096000 "POST /api/connections/test/ HTTP/1.1" 200 136
+INFO 2026-01-15 21:35:30,016 db_views 138744 125671175096000 Database connection created: user=vishnu, name=mongo-intelliquery, type=mongodb
+INFO 2026-01-15 21:35:30,017 log 138744 125671175096000 "POST /api/connections/ HTTP/1.1" 201 367
+INFO 2026-01-15 21:35:34,524 log 138744 125671076529856 "GET /api/connections/ HTTP/1.1" 200 769
+INFO 2026-01-15 21:35:34,524 log 138744 125671175096000 "GET /api/connections/ HTTP/1.1" 200 769
+INFO 2026-01-15 21:35:47,505 log 138744 125671076529856 "OPTIONS /api/query/mongo/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:36:14,201 _client 138744 125671175096000 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:36:18,430 _client 138744 125671175096000 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:36:18,432 query_views 138744 125671175096000 Auto-created chat session: 81eb1d4e-311e-490b-9e2e-fe26c01b8b5d with title: find all collections
+INFO 2026-01-15 21:36:18,436 logging_config 138744 125671175096000 Query executed: {'user_id': 1, 'query_type': 'mongodb', 'input_text': 'find all collections', 'status': 'success', 'generated_query': 'Certainly! To optimize a MongoDB query involving data from both **customers** and **orders** collections, we should focus on:\n\n- Early filtering (`$match`) to reduce the dataset as soon as possible\n- Using indexes on filter fields\n- Projection to limit fields returned\n- Efficient aggregation pipeline stages\n- Minimize data transfer and unnecessary computations\n\n---\n\n### Without a specific query, I\'ll assume the goal is:\n**"Find all customers from a specific city and their total purchase amount, ', 'execution_time_ms': 30910}
+INFO 2026-01-15 21:36:18,436 query_views 138744 125671175096000 MongoDB query processed: user=vishnu, mode=analysis, time_ms=30910
+ERROR 2026-01-15 21:36:18,437 logging_config 138744 125671175096000 Query failed: {'user_id': 1, 'query_type': 'mongodb', 'input_text': 'find all collections', 'status': 'error', 'error': "'MongoQueryView' object has no attribute '_format_mongo_response'"}
+ERROR 2026-01-15 21:36:18,437 query_views 138744 125671175096000 MongoDB query failed: 'MongoQueryView' object has no attribute '_format_mongo_response'
+ERROR 2026-01-15 21:36:18,437 log 138744 125671175096000 Internal Server Error: /api/query/mongo/
+ERROR 2026-01-15 21:36:18,437 log 138744 125671175096000 "POST /api/query/mongo/ HTTP/1.1" 500 102
+INFO 2026-01-15 21:37:03,689 autoreload 138744 125672200790144 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 21:37:05,142 autoreload 142158 127144257699968 Watching for file changes with StatReloader
+INFO 2026-01-15 21:37:12,381 autoreload 142158 127144257699968 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 21:37:13,285 autoreload 142320 139507000270976 Watching for file changes with StatReloader
+INFO 2026-01-15 21:37:47,246 autoreload 142320 139507000270976 /home/vishnu-kumar-k/IntelliQuery/backend/api/views/query_views.py changed, reloading.
+INFO 2026-01-15 21:37:48,176 autoreload 142708 129067560272000 Watching for file changes with StatReloader
+INFO 2026-01-15 21:37:52,545 _client 142708 129066533390016 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:37:52,756 _client 142708 129066533390016 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO 2026-01-15 21:37:52,756 _base_client 142708 129066533390016 Retrying request to /chat/completions in 5.000000 seconds
+INFO 2026-01-15 21:37:58,768 _client 142708 129066533390016 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:37:58,772 query_views 142708 129066533390016 Auto-created chat session: ad6b1027-7302-4996-83df-2149678240bd with title: find all collections
+INFO 2026-01-15 21:37:58,776 logging_config 142708 129066533390016 Query executed: {'user_id': 1, 'query_type': 'mongodb', 'input_text': 'find all collections', 'status': 'success', 'generated_query': 'Certainly! To optimize a MongoDB query involving data from both **customers** and **orders** collections, we should focus on:\n\n- Early filtering (`$match`) to reduce the dataset as soon as possible\n- Using indexes on filter fields\n- Projection to limit fields returned\n- Efficient aggregation pipeline stages\n- Minimize data transfer and unnecessary computations\n\n---\n\n### Without a specific query, I\'ll assume the goal is:\n**"Find all customers from a specific city and their total purchase amount, ', 'execution_time_ms': 6988}
+INFO 2026-01-15 21:37:58,776 query_views 142708 129066533390016 MongoDB query processed: user=vishnu, mode=analysis, time_ms=6988
+INFO 2026-01-15 21:37:58,777 log 142708 129066533390016 "POST /api/query/mongo/ HTTP/1.1" 200 5346
+INFO 2026-01-15 21:39:29,964 log 142708 129066533390016 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:39:29,966 log 142708 129066418046656 "OPTIONS /api/auth/profile/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:39:30,003 log 142708 129066533390016 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:39:30,011 log 142708 129066418046656 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 21:39:30,269 log 142708 129066418046656 "GET /api/connections/ HTTP/1.1" 200 794
+INFO 2026-01-15 21:39:30,290 log 142708 129066397075136 "GET /api/connections/ HTTP/1.1" 200 794
+INFO 2026-01-15 21:39:30,344 log 142708 129066407560896 "GET /api/chat/sessions/ HTTP/1.1" 200 3485
+INFO 2026-01-15 21:39:30,357 log 142708 129066533390016 "GET /api/chat/sessions/ HTTP/1.1" 200 3485
+INFO 2026-01-15 21:39:32,121 log 142708 129066418046656 "OPTIONS /api/chat/sessions/ad6b1027-7302-4996-83df-2149678240bd/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:39:32,121 log 142708 129066397075136 "OPTIONS /api/chat/sessions/ad6b1027-7302-4996-83df-2149678240bd/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:39:32,134 log 142708 129066407560896 "GET /api/connections/ HTTP/1.1" 200 794
+INFO 2026-01-15 21:39:32,134 log 142708 129066533390016 "GET /api/connections/ HTTP/1.1" 200 794
+INFO 2026-01-15 21:39:32,140 log 142708 129066418046656 "GET /api/chat/sessions/ad6b1027-7302-4996-83df-2149678240bd/messages/ HTTP/1.1" 200 10801
+INFO 2026-01-15 21:39:32,141 log 142708 129066397075136 "GET /api/chat/sessions/ad6b1027-7302-4996-83df-2149678240bd/messages/ HTTP/1.1" 200 10801
+INFO 2026-01-15 21:39:49,919 log 142708 129066418046656 "GET /api/connections/ HTTP/1.1" 200 794
+INFO 2026-01-15 21:39:49,919 log 142708 129066397075136 "GET /api/chat/sessions/ad6b1027-7302-4996-83df-2149678240bd/messages/ HTTP/1.1" 200 10801
+INFO 2026-01-15 21:39:49,919 log 142708 129066533390016 "GET /api/connections/ HTTP/1.1" 200 794
+INFO 2026-01-15 21:39:49,924 log 142708 129066407560896 "GET /api/chat/sessions/ad6b1027-7302-4996-83df-2149678240bd/messages/ HTTP/1.1" 200 10801
+INFO 2026-01-15 21:48:03,912 log 142708 129066397075136 "GET /api/connections/ HTTP/1.1" 200 794
+INFO 2026-01-15 21:48:03,913 log 142708 129066533390016 "GET /api/connections/ HTTP/1.1" 200 794
+INFO 2026-01-15 21:48:03,913 log 142708 129066418046656 "GET /api/chat/sessions/ad6b1027-7302-4996-83df-2149678240bd/messages/ HTTP/1.1" 200 10801
+INFO 2026-01-15 21:48:03,914 log 142708 129066407560896 "GET /api/chat/sessions/ad6b1027-7302-4996-83df-2149678240bd/messages/ HTTP/1.1" 200 10801
+INFO 2026-01-15 21:48:17,066 log 142708 129066418046656 "OPTIONS /api/chat/sessions/81eb1d4e-311e-490b-9e2e-fe26c01b8b5d/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 21:48:17,082 log 142708 129066407560896 "GET /api/chat/sessions/81eb1d4e-311e-490b-9e2e-fe26c01b8b5d/messages/ HTTP/1.1" 200 10801
+INFO 2026-01-15 21:48:18,008 log 142708 129066418046656 "GET /api/chat/sessions/b744680b-7811-4bf2-b33a-ec215bc5685f/messages/ HTTP/1.1" 200 11667
+INFO 2026-01-15 21:56:47,063 log 142708 129066418046656 "GET /api/connections/ HTTP/1.1" 200 794
+INFO 2026-01-15 21:56:47,081 log 142708 129066418046656 "GET /api/connections/ HTTP/1.1" 200 794
+INFO 2026-01-15 21:57:22,392 logging_config 142708 129066418046656 DB connection successful: user_id=1, type=postgresql, host=localhost, database=dvdrental
+INFO 2026-01-15 21:57:22,392 log 142708 129066418046656 "POST /api/connections/test/ HTTP/1.1" 200 385
+INFO 2026-01-15 21:57:24,273 db_views 142708 129066418046656 Database connection created: user=vishnu, name=dvdrental-db, type=postgresql
+INFO 2026-01-15 21:57:24,274 log 142708 129066418046656 "POST /api/connections/ HTTP/1.1" 201 381
+INFO 2026-01-15 21:57:27,186 log 142708 129066418046656 "GET /api/connections/ HTTP/1.1" 200 1176
+INFO 2026-01-15 21:57:27,186 log 142708 129066407560896 "GET /api/connections/ HTTP/1.1" 200 1176
+INFO 2026-01-15 21:57:27,188 log 142708 129066397075136 "GET /api/chat/sessions/b744680b-7811-4bf2-b33a-ec215bc5685f/messages/ HTTP/1.1" 200 11667
+INFO 2026-01-15 21:57:27,204 log 142708 129066397075136 "GET /api/chat/sessions/b744680b-7811-4bf2-b33a-ec215bc5685f/messages/ HTTP/1.1" 200 11667
+INFO 2026-01-15 21:57:50,247 sql_engine 142708 129066397075136 Executing direct SQL: SELECT c.name
+FROM category c
+WHERE c.category_id = (
+    SELECT fc.category_id
+    FROM film_catego...
+ERROR 2026-01-15 21:57:50,260 sql_engine 142708 129066397075136 SQL execution error: (psycopg2.errors.SyntaxError) syntax error at or near "optimise"
+LINE 17: optimise this query
+         ^
+
+[SQL: SELECT c.name
+FROM category c
+WHERE c.category_id = (
+    SELECT fc.category_id
+    FROM film_category fc
+    WHERE fc.film_id IN (
+        SELECT i.film_id
+        FROM inventory i
+        WHERE i.inventory_id IN (
+            SELECT r.inventory_id FROM rental r
+        )
+    )
+    GROUP BY fc.category_id
+    ORDER BY COUNT(*) DESC
+    LIMIT 1
+);
+optimise this query]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+INFO 2026-01-15 21:57:50,262 query_views 142708 129066397075136 Auto-created chat session: 8195722a-c91e-4d66-9d09-96a48bac7e14 with title: SELECT c.name
+FROM category c
+WHERE c.category_id...
+INFO 2026-01-15 21:57:50,268 logging_config 142708 129066397075136 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'SELECT c.name\nFROM category c\nWHERE c.category_id = (\n    SELECT fc.category_id\n    FROM film_category fc\n    WHERE fc.film_id IN (\n        SELECT i.film_id\n        FROM inventory i\n        WHERE i.in', 'status': 'success', 'generated_query': 'SELECT c.name\nFROM category c\nWHERE c.category_id = (\n    SELECT fc.category_id\n    FROM film_category fc\n    WHERE fc.film_id IN (\n        SELECT i.film_id\n        FROM inventory i\n        WHERE i.inventory_id IN (\n            SELECT r.inventory_id FROM rental r\n        )\n    )\n    GROUP BY fc.category_id\n    ORDER BY COUNT(*) DESC\n    LIMIT 1\n);\noptimise this query', 'execution_time_ms': 17}
+INFO 2026-01-15 21:57:50,268 query_views 142708 129066397075136 SQL query processed: user=vishnu, mode=execution, time_ms=17
+INFO 2026-01-15 21:57:50,268 log 142708 129066397075136 "POST /api/query/sql/ HTTP/1.1" 200 2170
+INFO 2026-01-15 21:58:00,082 sql_engine 142708 129066397075136 Executing direct SQL: SELECT c.name
+FROM category c
+WHERE c.category_id = (
+    SELECT fc.category_id
+    FROM film_catego...
+INFO 2026-01-15 21:58:04,997 _client 142708 129066397075136 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:58:05,004 logging_config 142708 129066397075136 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'SELECT c.name\nFROM category c\nWHERE c.category_id = (\n    SELECT fc.category_id\n    FROM film_category fc\n    WHERE fc.film_id IN (\n        SELECT i.film_id\n        FROM inventory i\n        WHERE i.in', 'status': 'success', 'generated_query': 'SELECT c.name\nFROM category c\nWHERE c.category_id = (\n    SELECT fc.category_id\n    FROM film_category fc\n    WHERE fc.film_id IN (\n        SELECT i.film_id\n        FROM inventory i\n        WHERE i.inventory_id IN (\n            SELECT r.inventory_id FROM rental r\n        )\n    )\n    GROUP BY fc.category_id\n    ORDER BY COUNT(*) DESC\n    LIMIT 1\n);', 'execution_time_ms': 4919}
+INFO 2026-01-15 21:58:05,005 query_views 142708 129066397075136 SQL query processed: user=vishnu, mode=execution, time_ms=4919
+INFO 2026-01-15 21:58:05,005 log 142708 129066397075136 "POST /api/query/sql/ HTTP/1.1" 200 2606
+INFO 2026-01-15 21:58:35,002 sql_engine 142708 129066397075136 Processing natural language query: Find customers who rented the same film more than once....
+INFO 2026-01-15 21:58:35,554 _client 142708 129066397075136 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 400 Bad Request"
+ERROR 2026-01-15 21:58:35,554 sql_engine 142708 129066397075136 LangChain SQL generation error: Error code: 400 - {'detail': 'Total content length of messages exceeds limit of 8000 characters for anonymous users. Get a free token at https://token.llm7.io to get access to higher limits.'}
+INFO 2026-01-15 21:58:35,823 _client 142708 129066397075136 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO 2026-01-15 21:58:35,823 _base_client 142708 129066397075136 Retrying request to /chat/completions in 5.000000 seconds
+INFO 2026-01-15 21:58:52,962 _client 142708 129066397075136 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 21:58:52,963 sql_engine 142708 129066397075136 Generated SQL: SELECT c.customer_id, c.first_name, c.last_name, f.title, COUNT(*) AS rental_count
+FROM customer c
+JOIN rental r ON c.customer_id = r.customer_id
+JOIN inventory i ON r.inventory_id = i.inventory_id
+JOIN film f ON i.film_id = f.film_id
+GROUP BY c.customer_id, c.first_name, c.last_name, f.title
+HAVING COUNT(*) > 1;
+INFO 2026-01-15 21:58:52,993 logging_config 142708 129066397075136 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'Find customers who rented the same film more than once.', 'status': 'success', 'generated_query': 'SELECT c.customer_id, c.first_name, c.last_name, f.title, COUNT(*) AS rental_count\nFROM customer c\nJOIN rental r ON c.customer_id = r.customer_id\nJOIN inventory i ON r.inventory_id = i.inventory_id\nJOIN film f ON i.film_id = f.film_id\nGROUP BY c.customer_id, c.first_name, c.last_name, f.title\nHAVING COUNT(*) > 1;', 'execution_time_ms': 17982}
+INFO 2026-01-15 21:58:52,993 query_views 142708 129066397075136 SQL query processed: user=vishnu, mode=generation, time_ms=17982
+INFO 2026-01-15 21:58:52,994 log 142708 129066397075136 "POST /api/query/sql/ HTTP/1.1" 200 23005
+INFO 2026-01-15 22:01:33,844 log 142708 129066397075136 "GET /api/chat/sessions/81eb1d4e-311e-490b-9e2e-fe26c01b8b5d/messages/ HTTP/1.1" 200 10801
+INFO 2026-01-15 22:01:35,135 log 142708 129066397075136 "GET /api/chat/sessions/ad6b1027-7302-4996-83df-2149678240bd/messages/ HTTP/1.1" 200 10801
+INFO 2026-01-15 22:01:38,578 log 142708 129066397075136 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 22:01:38,596 log 142708 129066397075136 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 22:01:38,665 log 142708 129066397075136 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:01:38,673 log 142708 129066407560896 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:01:38,699 log 142708 129066418046656 "GET /api/chat/sessions/ HTTP/1.1" 200 3971
+INFO 2026-01-15 22:01:38,703 log 142708 129066533390016 "GET /api/chat/sessions/ HTTP/1.1" 200 3971
+INFO 2026-01-15 22:01:40,005 log 142708 129066397075136 "OPTIONS /api/chat/sessions/8195722a-c91e-4d66-9d09-96a48bac7e14/messages/ HTTP/1.1" 200 0
+INFO 2026-01-15 22:01:40,020 log 142708 129066397075136 "GET /api/chat/sessions/8195722a-c91e-4d66-9d09-96a48bac7e14/messages/ HTTP/1.1" 200 31226
+INFO 2026-01-15 22:07:32,773 autoreload 142708 129067560272000 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 22:07:34,566 autoreload 158719 136943373668480 Watching for file changes with StatReloader
+INFO 2026-01-15 22:13:01,311 autoreload 158719 136943373668480 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 22:13:02,078 autoreload 161309 135310388605056 Watching for file changes with StatReloader
+INFO 2026-01-15 22:13:25,244 logging_config 161309 135309362726592 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'Find total revenue generated per city.', 'status': 'success'}
+INFO 2026-01-15 22:13:25,244 query_views 161309 135309362726592 SQL query processed: user=vishnu, mode=generation, time_ms=0
+INFO 2026-01-15 22:13:25,245 log 161309 135309362726592 "POST /api/query/sql/ HTTP/1.1" 200 322
+INFO 2026-01-15 22:13:34,061 sql_engine 161309 135309362726592 Processing natural language query: Find total revenue generated per city....
+INFO 2026-01-15 22:13:34,061 sql_engine 161309 135309362726592 Detected intents: ['aggregation', 'search']
+INFO 2026-01-15 22:13:35,045 _client 161309 135309362726592 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 400 Bad Request"
+ERROR 2026-01-15 22:13:35,046 sql_engine 161309 135309362726592 LangChain SQL generation error: Error code: 400 - {'detail': 'Total content length of messages exceeds limit of 8000 characters for anonymous users. Get a free token at https://token.llm7.io to get access to higher limits.'}
+INFO 2026-01-15 22:13:35,443 _client 161309 135309362726592 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO 2026-01-15 22:13:35,443 _base_client 161309 135309362726592 Retrying request to /chat/completions in 5.000000 seconds
+INFO 2026-01-15 22:13:43,183 _client 161309 135309362726592 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 22:13:43,188 sql_engine 161309 135309362726592 Generated SQL: SELECT city.city, SUM(payment.amount) AS total_revenue
+FROM payment
+JOIN rental ON payment.rental_id = rental.rental_id
+JOIN inventory ON rental.inventory_id = inventory.inventory_id
+JOIN store ON inv...
+ERROR 2026-01-15 22:13:43,213 logging_config 161309 135309362726592 Query failed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'Find total revenue generated per city.', 'status': 'error', 'error': 'Object of type Decimal is not JSON serializable'}
+ERROR 2026-01-15 22:13:43,213 query_views 161309 135309362726592 SQL query failed: Object of type Decimal is not JSON serializable
+ERROR 2026-01-15 22:13:43,213 log 161309 135309362726592 Internal Server Error: /api/query/sql/
+ERROR 2026-01-15 22:13:43,214 log 161309 135309362726592 "POST /api/query/sql/ HTTP/1.1" 500 84
+INFO 2026-01-15 22:14:41,281 autoreload 161309 135310388605056 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 22:14:42,137 autoreload 162444 123716893798528 Watching for file changes with StatReloader
+INFO 2026-01-15 22:15:52,921 autoreload 162444 123716893798528 /home/vishnu-kumar-k/IntelliQuery/backend/api/services/sql_engine.py changed, reloading.
+INFO 2026-01-15 22:15:53,897 autoreload 163057 126147970977920 Watching for file changes with StatReloader
+INFO 2026-01-15 22:16:00,858 sql_engine 163057 126146943387328 Processing natural language query: Find total revenue generated per city....
+INFO 2026-01-15 22:16:00,858 sql_engine 163057 126146943387328 Detected intents: ['aggregation', 'search']
+INFO 2026-01-15 22:16:01,460 _client 163057 126146943387328 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 400 Bad Request"
+ERROR 2026-01-15 22:16:01,461 sql_engine 163057 126146943387328 LangChain SQL generation error: Error code: 400 - {'detail': 'Total content length of messages exceeds limit of 8000 characters for anonymous users. Get a free token at https://token.llm7.io to get access to higher limits.'}
+INFO 2026-01-15 22:16:01,736 _client 163057 126146943387328 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+INFO 2026-01-15 22:16:01,736 _base_client 163057 126146943387328 Retrying request to /chat/completions in 5.000000 seconds
+INFO 2026-01-15 22:16:07,222 _client 163057 126146943387328 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 22:16:07,227 sql_engine 163057 126146943387328 Generated SQL: SELECT city.city, SUM(payment.amount) AS total_revenue
+FROM payment
+JOIN rental ON payment.rental_id = rental.rental_id
+JOIN inventory ON rental.inventory_id = inventory.inventory_id
+JOIN store ON inv...
+INFO 2026-01-15 22:16:07,253 logging_config 163057 126146943387328 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'Find total revenue generated per city.', 'status': 'success', 'generated_query': 'SELECT city.city, SUM(payment.amount) AS total_revenue\nFROM payment\nJOIN rental ON payment.rental_id = rental.rental_id\nJOIN inventory ON rental.inventory_id = inventory.inventory_id\nJOIN store ON inventory.store_id = store.store_id\nJOIN address ON store.address_id = address.address_id\nJOIN city ON address.city_id = city.city_id\nGROUP BY city.city;', 'execution_time_ms': 6413}
+INFO 2026-01-15 22:16:07,253 query_views 163057 126146943387328 SQL query processed: user=vishnu, mode=generation, time_ms=6413
+INFO 2026-01-15 22:16:07,254 log 163057 126146943387328 "POST /api/query/sql/ HTTP/1.1" 200 847
+INFO 2026-01-15 22:16:45,925 sql_engine 163057 126146943387328 Executing direct SQL: SELECT *
+FROM actor a
+WHERE (
+   SELECT COUNT(*)
+   FROM film_actor fa
+   WHERE fa.actor_id = a.acto...
+INFO 2026-01-15 22:17:08,660 _client 163057 126146943387328 HTTP Request: POST https://api.llm7.io/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-01-15 22:17:08,670 logging_config 163057 126146943387328 Query executed: {'user_id': 1, 'query_type': 'sql', 'input_text': 'SELECT *\nFROM actor a\nWHERE (\n   SELECT COUNT(*)\n   FROM film_actor fa\n   WHERE fa.actor_id = a.actor_id\n) > 20;', 'status': 'success', 'generated_query': 'SELECT *\nFROM actor a\nWHERE (\n   SELECT COUNT(*)\n   FROM film_actor fa\n   WHERE fa.actor_id = a.actor_id\n) > 20;', 'execution_time_ms': 22740}
+INFO 2026-01-15 22:17:08,670 query_views 163057 126146943387328 SQL query processed: user=vishnu, mode=execution, time_ms=22740
+INFO 2026-01-15 22:17:08,671 log 163057 126146943387328 "POST /api/query/sql/ HTTP/1.1" 200 20019
+INFO 2026-01-15 22:24:53,831 log 163057 126146918221504 "GET /api/chat/sessions/8195722a-c91e-4d66-9d09-96a48bac7e14/messages/ HTTP/1.1" 200 54315
+INFO 2026-01-15 22:24:53,834 log 163057 126146928707264 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:24:53,874 log 163057 126146943387328 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:25:11,476 log 163057 126146918221504 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:25:22,421 log 163057 126146918221504 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:25:22,428 log 163057 126146943387328 "GET /api/chat/sessions/8195722a-c91e-4d66-9d09-96a48bac7e14/messages/ HTTP/1.1" 200 54315
+INFO 2026-01-15 22:25:28,769 log 163057 126146918221504 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:25:28,769 log 163057 126146943387328 "GET /api/chat/sessions/8195722a-c91e-4d66-9d09-96a48bac7e14/messages/ HTTP/1.1" 200 54315
+INFO 2026-01-15 22:25:35,481 log 163057 126146918221504 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:25:35,481 log 163057 126146943387328 "GET /api/chat/sessions/8195722a-c91e-4d66-9d09-96a48bac7e14/messages/ HTTP/1.1" 200 54315
+INFO 2026-01-15 22:26:13,008 log 163057 126146918221504 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:26:13,010 log 163057 126146943387328 "GET /api/chat/sessions/8195722a-c91e-4d66-9d09-96a48bac7e14/messages/ HTTP/1.1" 200 54315
+INFO 2026-01-15 22:26:13,667 log 163057 126146918221504 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:26:21,012 log 163057 126146943387328 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 22:26:21,030 log 163057 126146918221504 "GET /api/auth/profile/ HTTP/1.1" 200 444
+INFO 2026-01-15 22:26:21,086 log 163057 126146918221504 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:26:21,091 log 163057 126146907735744 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:26:21,109 log 163057 126146943387328 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:26:21,110 log 163057 126146928707264 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:27:24,666 log 163057 126146943387328 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:27:41,926 log 163057 126146918221504 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:27:43,274 log 163057 126146943387328 "GET /api/chat/sessions/8195722a-c91e-4d66-9d09-96a48bac7e14/messages/ HTTP/1.1" 200 54315
+INFO 2026-01-15 22:28:40,962 log 163057 126146918221504 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:28:44,605 log 163057 126146943387328 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:29:50,345 log 163057 126146918221504 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:35:13,076 log 163057 126146918221504 "OPTIONS /api/auth/logout/ HTTP/1.1" 200 0
+WARNING 2026-01-15 22:35:13,078 log 163057 126146918221504 Unauthorized: /api/auth/logout/
+WARNING 2026-01-15 22:35:13,078 log 163057 126146918221504 "POST /api/auth/logout/ HTTP/1.1" 401 172
+INFO 2026-01-15 22:35:13,123 log 163057 126146918221504 "OPTIONS /api/auth/token/refresh/ HTTP/1.1" 200 0
+INFO 2026-01-15 22:35:13,183 log 163057 126146918221504 "POST /api/auth/token/refresh/ HTTP/1.1" 200 489
+WARNING 2026-01-15 22:35:13,238 auth_views 163057 126146918221504 Could not blacklist token: Token is blacklisted
+INFO 2026-01-15 22:35:13,238 logging_config 163057 126146918221504 Logout: user=vishnu, ip=127.0.0.1
+INFO 2026-01-15 22:35:13,238 auth_views 163057 126146918221504 User logged out: vishnu
+INFO 2026-01-15 22:35:13,238 log 163057 126146918221504 "POST /api/auth/logout/ HTTP/1.1" 200 31
+INFO 2026-01-15 22:35:57,199 logging_config 163057 126146918221504 Login successful: user=vishnu, ip=127.0.0.1
+INFO 2026-01-15 22:35:57,199 auth_views 163057 126146918221504 User logged in: vishnu
+INFO 2026-01-15 22:35:57,202 log 163057 126146918221504 "POST /api/auth/login/ HTTP/1.1" 200 961
+INFO 2026-01-15 22:35:57,285 log 163057 126146907735744 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:35:57,287 log 163057 126146928707264 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:35:57,300 log 163057 126146943387328 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:35:57,300 log 163057 126146918221504 "GET /api/chat/sessions/ HTTP/1.1" 200 3972
+INFO 2026-01-15 22:36:11,368 log 163057 126146943387328 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:36:11,368 log 163057 126146918221504 "GET /api/connections/ HTTP/1.1" 200 1201
+INFO 2026-01-15 22:37:20,184 logging_config 163057 126146918221504 DB connection successful: user_id=1, type=postgresql, host=localhost, database=mydb1
+INFO 2026-01-15 22:37:20,185 log 163057 126146918221504 "POST /api/connections/test/ HTTP/1.1" 200 234
+INFO 2026-01-15 22:37:28,752 logging_config 163057 126146943387328 DB connection successful: user_id=1, type=postgresql, host=localhost, database=mydb1
+INFO 2026-01-15 22:37:28,753 log 163057 126146943387328 "POST /api/connections/test/ HTTP/1.1" 200 234
+INFO 2026-01-15 22:37:37,589 db_views 163057 126146918221504 Database connection created: user=vishnu, name=mydb1, type=postgresql
+INFO 2026-01-15 22:37:37,590 log 163057 126146918221504 "POST /api/connections/ HTTP/1.1" 201 366
+INFO 2026-01-15 22:37:43,918 log 163057 126146918221504 "GET /api/connections/ HTTP/1.1" 200 1568
+INFO 2026-01-15 22:37:43,918 log 163057 126146943387328 "GET /api/connections/ HTTP/1.1" 200 1568
+INFO 2026-01-15 22:37:45,402 log 163057 126146918221504 "GET /api/chat/sessions/8195722a-c91e-4d66-9d09-96a48bac7e14/messages/ HTTP/1.1" 200 54315

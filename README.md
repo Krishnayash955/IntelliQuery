@@ -1,12 +1,20 @@
 # IntelliQuery
 
-A powerful SQL + MongoDB + CSV analysis assistant powered by LangChain and LLM.
+A powerful SQL + MongoDB + CSV analysis assistant powered by **LangChain** and LLM with user authentication and multi-database support.
+
+## 📚 Documentation
+
+- **[LangChain Integration Guide](docs/LANGCHAIN_INTEGRATION.md)** - Detailed documentation on LangChain usage
+- **[Quick Reference](docs/QUICK_REFERENCE.md)** - Quick reference for common tasks
 
 ## Architecture
 
 This project uses:
-- **Backend**: Django REST Framework API
+- **Backend**: Django REST Framework API with JWT Authentication
 - **Frontend**: React with TypeScript + Vite + Material-UI
+- **Database**: PostgreSQL (main app database)
+- **User Databases**: PostgreSQL, MySQL, MongoDB (user-connected)
+- **LLM Integration**: LangChain with OpenAI/Custom LLM providers
 
 ## Features
 
@@ -15,25 +23,45 @@ This project uses:
 - **MongoDB Mode**: Generate and analyze MongoDB queries  
 - **CSV Mode**: Analyze uploaded CSV files with pandas and generate visualizations
 
-🤖 **Intelligent Routing**
-- Automatically classifies user requests as SQL, MongoDB, or CSV based on keywords
-- Seamless switching between modes
+🔐 **User Authentication**
+- JWT-based authentication
+- User registration and login
+- Login history tracking
+- Password change functionality
+
+🗄️ **Database Connection Management**
+- Connect to PostgreSQL, MySQL, or MongoDB databases
+- Test connections before saving
+- Multiple connections per user
+- Schema discovery and exploration
+
+💬 **Chat History**
+- Persistent chat sessions
+- Message history per session
+- Session management (create, rename, delete)
 
 📊 **Smart Analysis**
 - Execute Python code for data analysis and visualization
 - Support for multiple plots
 - Virtual tables/collections for non-existent schemas
 
-💬 **Natural Language Processing**
-- Convert natural language to SQL or MongoDB queries
-- Analyze and optimize existing queries
-- Display schema information and samples
+🤖 **LangChain-Powered Intelligence**
+- Natural language to SQL/MongoDB query conversion
+- Schema-aware query generation using SQLDatabase utility
+- Few-shot learning with curated examples
+- Query intent classification (advice, aggregation, search, etc.)
+- Automatic query optimization recommendations
+
+📝 **Robust Logging**
+- Separate log files for different concerns (app, error, queries, auth, database, llm)
+- Query tracking and performance monitoring
 
 🎨 **Modern User Interface**
 - React + Material-UI frontend
+- Separate pages for SQL and MongoDB queries
+- Chat history sidebar
 - File upload for CSV processing
 - Syntax-highlighted code display
-- Real-time results and visualizations
 
 ## Project Structure
 
@@ -42,19 +70,27 @@ IntelliQuery/
 ├── backend/                    # Django Backend
 │   ├── manage.py
 │   ├── requirements.txt
+│   ├── logs/                   # Log files directory
 │   ├── intelliquery/           # Django project settings
 │   │   ├── settings.py
 │   │   ├── urls.py
 │   │   └── wsgi.py
 │   └── api/                    # REST API app
-│       ├── views.py            # API endpoints
-│       ├── urls.py
+│       ├── models.py           # Database models
+│       ├── serializers.py      # DRF serializers
+│       ├── urls.py             # API routes
+│       ├── logging_config.py   # Logging setup
+│       ├── views/              # API views
+│       │   ├── auth_views.py   # Authentication
+│       │   ├── db_views.py     # Database connections
+│       │   ├── chat_views.py   # Chat sessions
+│       │   └── query_views.py  # Query processing
 │       ├── services/           # Business logic
-│       │   ├── config.py       # LLM configuration
 │       │   ├── router.py       # Query routing
-│       │   ├── sql_engine.py   # SQL generation/analysis
+│       │   ├── sql_engine.py   # SQL processing
+│       │   ├── mongo_agent.py  # MongoDB processing
 │       │   ├── csv_agent.py    # CSV analysis
-│       │   └── mongo_agent.py  # MongoDB queries
+│       │   └── dynamic_db.py   # Dynamic DB connections
 │       └── utils/
 │           └── db.py           # Database utilities
 │
@@ -64,7 +100,16 @@ IntelliQuery/
 │   ├── src/
 │   │   ├── main.tsx
 │   │   ├── App.tsx
+│   │   ├── contexts/
+│   │   │   └── AuthContext.tsx
+│   │   ├── pages/
+│   │   │   ├── Login.tsx
+│   │   │   ├── Register.tsx
+│   │   │   ├── SQLQueryPage.tsx
+│   │   │   ├── MongoQueryPage.tsx
+│   │   │   └── ConnectionsPage.tsx
 │   │   ├── components/
+│   │   │   ├── ChatSidebar.tsx
 │   │   │   ├── FileUpload.tsx
 │   │   │   └── ResultDisplay.tsx
 │   │   └── services/
@@ -81,7 +126,19 @@ IntelliQuery/
 ### Prerequisites
 - Python 3.10+
 - Node.js 18+
+- PostgreSQL 14+
 - MongoDB (optional, for MongoDB features)
+
+### Database Setup
+
+1. Create PostgreSQL database:
+```bash
+sudo -u postgres psql
+CREATE DATABASE intelliquery;
+CREATE USER postgres WITH PASSWORD 'postgres';
+GRANT ALL PRIVILEGES ON DATABASE intelliquery TO postgres;
+\q
+```
 
 ### Backend Setup
 
@@ -97,6 +154,9 @@ pip install -r requirements.txt
 
 # Run migrations
 python manage.py migrate
+
+# Create superuser (optional)
+python manage.py createsuperuser
 
 # Start the development server
 python manage.py runserver
@@ -116,22 +176,53 @@ npm install
 npm run dev
 ```
 
-The frontend will be available at `http://localhost:3000`
+The frontend will be available at `http://localhost:5173`
 
 ## API Endpoints
 
+### Authentication
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/api/auth/register/` | POST | Register new user |
+| `/api/auth/login/` | POST | Login and get JWT tokens |
+| `/api/auth/logout/` | POST | Logout and blacklist token |
+| `/api/auth/token/refresh/` | POST | Refresh access token |
+| `/api/auth/profile/` | GET/PATCH | Get or update user profile |
+| `/api/auth/change-password/` | POST | Change password |
+| `/api/auth/login-history/` | GET | Get login history |
+
+### Database Connections
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/api/connections/` | GET/POST | List or create connections |
+| `/api/connections/<id>/` | GET/PATCH/DELETE | Manage specific connection |
+| `/api/connections/test/` | POST | Test connection settings |
+
+### Chat Sessions
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/api/chat/sessions/` | GET/POST | List or create chat sessions |
+| `/api/chat/sessions/<id>/` | GET/PATCH/DELETE | Manage specific session |
+| `/api/chat/sessions/<id>/messages/` | GET | Get session messages |
+| `/api/chat/sessions/<id>/clear/` | DELETE | Clear session messages |
+
+### Query Processing
 | Endpoint | Method | Description |
 |----------|--------|-------------|
 | `/api/health/` | GET | Health check |
-| `/api/upload-csv/` | POST | Upload a CSV file |
-| `/api/query/` | POST | Process a query (SQL/MongoDB/CSV) |
+| `/api/query/sql/` | POST | Process SQL query |
+| `/api/query/mongo/` | POST | Process MongoDB query |
+| `/api/query/csv/upload/` | POST | Upload CSV file |
+| `/api/query/csv/analyze/` | POST | Analyze CSV data |
+| `/api/query/history/` | GET | Get query history |
 
-### Query Request Body
+### Example Query Request
 
 ```json
 {
-  "query": "Your natural language query or SQL/MongoDB statement",
-  "csv_data": [{"col1": "val1", ...}]
+  "query": "Get all customers who made a purchase in the last month",
+  "session_id": 1,
+  "connection_id": 2
 }
 ```
 
@@ -142,8 +233,19 @@ Create a `.env` file in the backend directory:
 ```env
 DEBUG=True
 DJANGO_SECRET_KEY=your-secret-key
+
+# PostgreSQL (Main App Database)
+DB_NAME=intelliquery
+DB_USER=postgres
+DB_PASSWORD=postgres
+DB_HOST=localhost
+DB_PORT=5432
+
+# MongoDB (Optional)
 MONGO_URI=mongodb://localhost:27017/
 MONGO_DB_NAME=intelliquery
+
+# LLM API
 OPENAI_API_KEY=your-api-key
 OPENAI_API_BASE=https://api.llm7.io/v1
 ```
